@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-08",
+  "batch": 3,
+  "items": [
+    {
+      "id": "d7cf6a34d24870157e7e247ae248b0fbbf27410a",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-role"
+      ],
+      "summary": "Essay on moving from AI pilot work to AI design strategy.",
+      "whyItMatters": "A career-angle read.",
+      "organization": "medium"
+    },
+    {
+      "id": "1951d3d0aee338debdab6dad1808ff5a6886ab55",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "ui-language",
+        "agents"
+      ],
+      "summary": "Link to Declare, a UI language meant for people and AI to share.",
+      "whyItMatters": "Worth a look if you prototype with agents.",
+      "organization": "declare"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "3ed9342f72fb0abb80a655faefefbb3c4571953d",
+      "reason": "off-beat"
+    },
+    {
+      "id": "cd271349756912e48a2305332a988c6502dc2f24",
+      "reason": "off-beat"
+    },
+    {
+      "id": "2c4a4a7dbe5353af5b6b265f3f7fa7cf9bbe6a23",
+      "reason": "off-beat"
+    },
+    {
+      "id": "bcd827b0e018fbc6916f6922abda16c3e9af71d9",
+      "reason": "off-beat"
+    }
+  ],
+  "clusterLabels": [],
+  "fetches": []
+}
