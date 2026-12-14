@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-14",
+  "batch": 1,
+  "items": [
+    {
+      "id": "0122aef8cd0a100f4ca14c690e88c8bf77e64404",
+      "scores": {
+        "importance": 2,
+        "trend": 1,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Research",
+      "tags": [
+        "gui-agents"
+      ],
+      "summary": "Technical report on a mobile GUI agent designed to operate on real phones, pairing the model with a custom harness.",
+      "whyItMatters": "Shows where phone-operating agents are heading; little to apply yet.",
+      "organization": "colorgui"
+    },
+    {
+      "id": "371e72907ff4571b1ab594b67fd5ff9ce273f29c",
+      "scores": {
+        "importance": 2,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Research",
+      "tags": [
+        "gui-agents"
+      ],
+      "summary": "Preprint on a training-free way for agents to decide where to click on a screen, using evidence checks.",
+      "whyItMatters": "Background on how agents read your UI, which affects target sizing and labels.",
+      "organization": "pace-authors"
+    },
+    {
+      "id": "8aa4f3ca0f7e99e3f99674431213e91e11333552",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 8
+      },
+      "category": "Research",
+      "tags": [
+        "designer-workflow",
+        "ux-research"
+      ],
+      "summary": "NN/g author lays out six core proficiencies UX practitioners need to work well with AI tools.",
+      "whyItMatters": "A ready checklist for what to learn before AI reshapes your UX role.",
+      "organization": "nielsen norman group"
+    },
+    {
+      "id": "6e4402e17c8cb6bf66b6de607ff7cb037fec78ac",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "ui-generation"
+      ],
+      "summary": "Lovable post arguing that the app a tool produces should be the measure of an AI builder, not abstract benchmarks.",
+      "whyItMatters": "Useful lens when judging prompt-to-app tools for real design work.",
+      "organization": "lovable"
+    },
+    {
+      "id": "6a380ff55e989b0d3dfc7baaaf0cefeb8d91b0cb",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "image-generation"
+      ],
+      "summary": "Hands-on comparison of two image models across ten everyday tasks, written from a design-tooling perspective.",
+      "whyItMatters": "Helps pick an image model for mockups and assets without trial and error.",
+      "organization": "builder.io"
+    },
+    {
+      "id": "effdb8f670e6df079c72166c2442212dceb5760b",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 6
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "Figma post on how company leaders are approaching AI adoption so it sticks inside teams.",
+      "whyItMatters": "Framing you can borrow when pitching AI practices to your own team.",
+      "organization": "figma"
+    },
+    {
+      "id": "cb517d005a3843494079baa49b6d82d91621f321",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 5,
+        "credibility": 7
+      },
+      "category": "News",
+      "tags": [
+        "designer-workflow",
+        "visual-design"
+      ],
+      "summary": "OpenAI write-up on working with Mazda to rethink automotive design using its Astra tooling.",
+      "whyItMatters": "A look at AI in industrial and automotive visual design, beyond screens.",
+      "organization": "openai"
+    },
+    {
+      "id": "d7b04ca90d3cf547f0e07560942da79b39794f00",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 5,
+        "credibility": 5
+      },
+      "category": "Research",
+      "tags": [
+        "agent-skills"
+      ],
+      "summary": "Paper proposing a way to model which rules govern which actions in agent skills, so skill behavior can be specified.",
+      "whyItMatters": "Early thinking on making skill files more predictable to write and test.",
+      "organization": "huggingface papers"
+    },
+    {
+      "id": "dc82e89abe676064f117ccd9647bb691dbc7ee99",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 6
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "designer-workflow",
+        "figma"
+      ],
+      "summary": "Figma post describing the AI tools one of its product managers uses day to day.",
+      "whyItMatters": "Concrete tool habits to compare against your own setup.",
+      "organization": "figma"
+    },
+    {
+      "id": "dae8af6d855396c032214894da485b404d65cd67",
+      "scores": {
+        "importance": 6,
+        "trend": 1,
+        "novelty": 4,
+        "credibility": 9
+      },
+      "category": "News",
+      "tags": [
+        "image-generation"
+      ],
+      "summary": "Google DeepMind announces Nano Banana 3, an image model pitched on finer creative control over edits.",
+      "whyItMatters": "Finer edit control matters for retouching and asset iteration workflows.",
+      "organization": "google deepmind"
+    },
+    {
+      "id": "217e5f8f1b67d4daa855f20517cc7312a7cd6851",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 8
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "ui-generation"
+      ],
+      "summary": "Lovable ships a redesigned Security view for projects built on its platform.",
+      "whyItMatters": "Relevant if you hand off Lovable-built prototypes to production.",
+      "organization": "lovable"
+    },
+    {
+      "id": "931b86c8409e43705cda0e913498c838dba415c6",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "ui-generation"
+      ],
+      "summary": "Builder.io recap of the month of product updates to the Cursor-based tool it calls Grok Build.",
+      "whyItMatters": "Quick way to catch up on code-generation features that touch front-end work.",
+      "organization": "builder.io"
+    },
+    {
+      "id": "c4452f119324a94d2637f7721dcff957518824fc",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems"
+      ],
+      "summary": "Essay on preparing a design system so AI tools can use it reliably.",
+      "whyItMatters": "Gives you a starting list for making your system machine-readable.",
+      "organization": "design systems collective"
+    },
+    {
+      "id": "bb2be3c32438d90ebe1b9356a72fbbf017b118ed",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 2,
+        "credibility": 7
+      },
+      "category": "Tutorials",
+      "tags": [
+        "design-systems"
+      ],
+      "summary": "Smashing guide to writing design system documentation that AI tools can consume.",
+      "whyItMatters": "Concrete documentation habits that make AI-generated UI follow your system.",
+      "organization": "smashing magazine"
+    },
+    {
+      "id": "81bfde77129eaf14cc295d333e6ddf4bda178e45",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "designer-workflow"
+      ],
+      "summary": "A designer reflects on the difficulties of building a design system with AI as the main aid.",
+      "whyItMatters": "Honest pitfalls to expect before leaning on AI for system work.",
+      "organization": "design systems collective"
+    },
+    {
+      "id": "21077de47fdcb5953311b4b7c8d03c7d5ade7493",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "agent-skills",
+        "ui-generation"
+      ],
+      "summary": "Article on using a DESIGN.md brief so AI-generated interfaces avoid looking generic.",
+      "whyItMatters": "A file-based brief is a cheap way to steer generated UI toward your style.",
+      "organization": "design systems collective"
+    },
+    {
+      "id": "5ab3f35490d293de6e83e24486dd925854c180a9",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "Personal essay on how learning to code changed one designer's approach to working with AI.",
+      "whyItMatters": "A case for picking up code basics to direct AI tools better.",
+      "organization": "ux collective"
+    },
+    {
+      "id": "fa11393b99604bb5027ede60eb2c990200809ebe",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "Opinion piece arguing AI tools tend to flatter ideas rather than challenge them.",
+      "whyItMatters": "A reminder to seek real critique alongside AI feedback.",
+      "organization": "ux collective"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "156f77142f4d44e879dd1e76ece6d0ff72138c89",
+      "reason": "off-beat"
+    },
+    {
+      "id": "314d76553fd7dd3749e0f816395a059ea00ae106",
+      "reason": "off-beat"
+    },
+    {
+      "id": "555ea33b60f194390c3d90f16207dfa288c0f40f",
+      "reason": "off-beat"
+    },
+    {
+      "id": "96b2df773b9f67fd8c27f8a26a5169b6e6e14263",
+      "reason": "off-beat"
+    },
+    {
+      "id": "ad43baee5b9f4586e5f46f034e521a766eb050c4",
+      "reason": "off-beat"
+    },
+    {
+      "id": "b2687a9230c51ce205a1e485a316e0f3071d1b2e",
+      "reason": "off-beat"
+    },
+    {
+      "id": "756019390af2caae52eed1eea5f9b965ef6f4fa8",
+      "reason": "off-beat"
+    },
+    {
+      "id": "9fe7bcb6303cef76dcea524be26714ea041c447f",
+      "reason": "off-beat"
+    },
+    {
+      "id": "1cf4cebc6bf6390cfbc923b50d26d72acd19bd15",
+      "reason": "off-beat"
+    },
+    {
+      "id": "d4327896f5ce6dfe63b490a963d5a638ac205f50",
+      "reason": "off-beat"
+    },
+    {
+      "id": "02a587b2559d8c9807d1e6480ad23246eb2555ad",
+      "reason": "off-beat"
+    },
+    {
+      "id": "fb1b59d33daeab0334cfd9de0ffd09a493732358",
+      "reason": "off-beat"
+    }
+  ],
+  "clusterLabels": [
+    {
+      "id": "c-e34feea8d4",
+      "label": "AI-ready design system documentation"
+    }
+  ],
+  "fetches": []
+}
