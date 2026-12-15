@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "batch": 3,
+  "items": [
+    {
+      "id": "7ae02e4e640e5d4eed37d0e647111bd14948ede9",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "News",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "Sidebar link on how a solo designer uses AI.",
+      "whyItMatters": "Ideas for small-team or freelance AI use.",
+      "organization": "sidebar"
+    },
+    {
+      "id": "776a99f0b2df1c75a4e589914eb1a1c65da0682d",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow",
+        "visual-design"
+      ],
+      "summary": "Agency view on which branding tasks it automates with AI and which stay human.",
+      "whyItMatters": "Useful split for deciding what to delegate to AI in branding.",
+      "organization": "qream design agency"
+    },
+    {
+      "id": "9633a092dfd9fcef85aa927ab928d289ccf17947",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "UX Planet piece on the biggest bottleneck in Claude Code and how to fix it.",
+      "whyItMatters": "Relevant if you code prototypes with Claude Code.",
+      "organization": "anthropic"
+    },
+    {
+      "id": "7a70bb0886bcbd5489852743f20afba61b738d32",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "Essay arguing judgment matters most when building becomes cheap.",
+      "whyItMatters": "Supports investing in taste and decision-making skills.",
+      "organization": "medium"
+    },
+    {
+      "id": "dbc5960a2a015ced6428348cada119bfcaf474a8",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems"
+      ],
+      "summary": "Opinion that design systems now work as instruction manuals for machines.",
+      "whyItMatters": "Another prompt to document your system for AI use.",
+      "organization": "medium"
+    }
+  ],
+  "skipped": [],
+  "clusterLabels": [],
+  "fetches": []
+}

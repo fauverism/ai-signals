@@ -1,0 +1,378 @@
+{
+  "date": "2026-11-30",
+  "batch": 2,
+  "items": [
+    {
+      "id": "ccc7fa36869f8cdb4d7407175373c6861b0fe69f",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow",
+        "ux-research"
+      ],
+      "summary": "Jakob Nielsen sets out his view of which UX tasks AI will be able to take on and roughly when.",
+      "whyItMatters": "A forecast to test against your own plans for skills and role changes.",
+      "organization": "nielsen-norman"
+    },
+    {
+      "id": "ef4b041fa3bbc3db85d27da361035dce18a4fee1",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "advertising",
+        "creative-ethics"
+      ],
+      "summary": "Fast Company reports Coca-Cola made its new holiday ad without generative AI, after criticism of earlier AI-made spots.",
+      "whyItMatters": "A data point in the craft-versus-AI debate over brand imagery.",
+      "organization": "coca-cola"
+    },
+    {
+      "id": "aec643d8fdc0522669044314d761163c0114b7e7",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "ui-generation",
+        "designer-workflow"
+      ],
+      "summary": "An account of how product teams work when their design system is built to be consumed by AI tools.",
+      "whyItMatters": "Concrete ideas for making your system legible to AI builders.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "f57a5aeac021caafdffc207ec9898058d7035fc0",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "creative-ethics",
+        "branding"
+      ],
+      "summary": "Fast Company profiles how Aerie's brand lead is adapting its authenticity promise for an era of AI imagery.",
+      "whyItMatters": "Shows how a major brand frames human-made imagery.",
+      "organization": "aerie"
+    },
+    {
+      "id": "0d2ba78c76c314df89b20fe670a08d76d5e0951f",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-research",
+        "designer-workflow"
+      ],
+      "summary": "Jakob Nielsen's roundup of short UX items, including AI and discoverability.",
+      "whyItMatters": "Quick scan of the latest UX commentary.",
+      "organization": "nielsen-norman"
+    },
+    {
+      "id": "a2e9dee5fb857663588ad6d2b87b20b51061dffb",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-ux"
+      ],
+      "summary": "A short essay on perceived versus real capability in AI products, shared via Sidebar.",
+      "whyItMatters": "Possible framing for setting honest expectations in AI interfaces.",
+      "organization": "voice-in-the-machine"
+    },
+    {
+      "id": "e76f636448d5f14c41630f8e1c45d6deac417b1e",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "vibe-coding",
+        "designer-workflow",
+        "ui-generation"
+      ],
+      "summary": "First part of a series on how designers can triage prototypes their managers built with vibe coding.",
+      "whyItMatters": "Practical framing for reviewing AI-built prototypes.",
+      "organization": "design-bootcamp"
+    },
+    {
+      "id": "1ab0a3298085d8b53458f4de912eb2172ff074ee",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "vibe-coding",
+        "craft"
+      ],
+      "summary": "An essay arguing that vibe-coded apps did not lower quality standards that were already low.",
+      "whyItMatters": "A counterpoint in the quality debate around AI-built apps.",
+      "organization": "design-bootcamp"
+    },
+    {
+      "id": "30b190601e70272cd9458d1179b47e4d15a312f1",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Tutorials",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "Overview of AI concepts product designers should know beyond writing prompts.",
+      "whyItMatters": "A checklist of concepts to build fluency for working with AI teams.",
+      "organization": "design-bootcamp"
+    },
+    {
+      "id": "b50beb7e64be1af31495cf5726fb9c698ffa2261",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "personalization",
+        "ai-ux"
+      ],
+      "summary": "A post on AI-driven personalization replacing template-based shopping experiences.",
+      "whyItMatters": "Personalization is changing storefront layouts; thin on specifics.",
+      "organization": "foduu"
+    },
+    {
+      "id": "a100ada023a25aa9a836b25d4a5a2fb26466d089",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "visual-design",
+        "ai-ux"
+      ],
+      "summary": "An essay on teaching machines to judge visual hierarchy the way designers squint at layouts.",
+      "whyItMatters": "Interesting frame for automated visual critique.",
+      "organization": "medium"
+    },
+    {
+      "id": "4b8ea2b3e69dd5496ca48c0db1b39571c5b8a3f9",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "designer-workflow"
+      ],
+      "summary": "Nick Babich lists practices for working with Claude Code 2.0 aimed at design-minded users.",
+      "whyItMatters": "Setup tips if you are moving from designing to building with agents.",
+      "organization": "anthropic"
+    },
+    {
+      "id": "dd0121ed29f00287ae8ea8318c9ae93d5b9a1a10",
+      "scores": {
+        "importance": 5,
+        "trend": 1,
+        "novelty": 5,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "mcp",
+        "agent-skills"
+      ],
+      "summary": "Nick Babich covers an MCP 2.0 upgrade and what it adds for people connecting AI tools to other apps.",
+      "whyItMatters": "MCP changes affect how design tools plug into agents.",
+      "organization": "anthropic"
+    },
+    {
+      "id": "1996d27333a11891de0b97341a6ab603b0023bf8",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "claude-code",
+        "designer-workflow"
+      ],
+      "summary": "Nick Babich walks through a Claude feature meant to help take a product from build to shipped.",
+      "whyItMatters": "Shows an end-to-end path for designers shipping code.",
+      "organization": "anthropic"
+    },
+    {
+      "id": "a97de1ba03eaf25eaf608b34622878cc3a95a587",
+      "scores": {
+        "importance": 5,
+        "trend": 1,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "Tutorials",
+      "tags": [
+        "agent-skills",
+        "claude-code"
+      ],
+      "summary": "A guide to creating a new skill for Claude Code in a sound way, written for designers and makers.",
+      "whyItMatters": "Learn to package your design know-how as a reusable skill.",
+      "organization": "anthropic"
+    },
+    {
+      "id": "05bf2cc9a557d74d3ba17ac7f2057b1d926b5bcb",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-slop",
+        "craft",
+        "designer-workflow"
+      ],
+      "summary": "A survivor's guide on spotting and resisting low-quality AI-generated design output.",
+      "whyItMatters": "Gives vocabulary for pushing back on generic AI output.",
+      "organization": "uxdesign.cc"
+    },
+    {
+      "id": "c321a1164702c253fdbb0ddb41415fde28f6f91c",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 5,
+        "credibility": 4
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "generative-ui",
+        "motion"
+      ],
+      "summary": "A site showcasing generative loading animations, shared through Sidebar.",
+      "whyItMatters": "Inspiration for generated micro-interactions.",
+      "organization": "generative-loaders"
+    },
+    {
+      "id": "aae629f8ea108615598044b0b057219a5a86efee",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "A designer recounts how AI has worked its way into their design process.",
+      "whyItMatters": "A personal case study with workflow ideas.",
+      "organization": "medium"
+    },
+    {
+      "id": "35f219ca143d4ad82d7929a7b6088067e26f972b",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "claude",
+        "designer-workflow"
+      ],
+      "summary": "Nick Babich summarizes four recently added Claude features.",
+      "whyItMatters": "Catch up on Claude features that may affect design work.",
+      "organization": "anthropic"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "a9ba02207a1651449f62161f4631534df6199d1b",
+      "reason": "off-beat"
+    },
+    {
+      "id": "23a5fc71174480d7d16b4c977925255964d53a65",
+      "reason": "off-beat"
+    },
+    {
+      "id": "87f2119e50738a5b322978ced47d271cb94c33c0",
+      "reason": "off-beat"
+    },
+    {
+      "id": "f5ab90da84e6e6c3676e0c9279441551e8371335",
+      "reason": "off-beat"
+    },
+    {
+      "id": "f3e8c68eb1dbc7930b944a4a0ce7b09727593fa7",
+      "reason": "listicle"
+    },
+    {
+      "id": "f4f3ac21dac08b67a8c8c5ab6af48dbe9fba0049",
+      "reason": "off-beat"
+    },
+    {
+      "id": "d646d0820a3d50b449d158e32405f10c51f38070",
+      "reason": "off-beat"
+    },
+    {
+      "id": "fb482b3096d367bbfb23283c2ec58cd6be1c819b",
+      "reason": "off-beat"
+    },
+    {
+      "id": "45408bd1b256561122c0c5cd5edea86feafdc942",
+      "reason": "listicle"
+    },
+    {
+      "id": "107fb2e6af4a47048ce5275b6796913cc433acae",
+      "reason": "listicle"
+    },
+    {
+      "id": "f8689fe49f3cb5c0c601a70e6f424d60e9776f63",
+      "reason": "off-beat"
+    }
+  ],
+  "clusterLabels": [],
+  "fetches": []
+}

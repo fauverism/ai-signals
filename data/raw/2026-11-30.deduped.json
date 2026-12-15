@@ -1,0 +1,1644 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T11:08:48Z",
+  "params": {
+    "cap": 150,
+    "perSourceCap": 8,
+    "nearDupHours": 168,
+    "nearDupJaccard": 0.6,
+    "clusterHours": 168
+  },
+  "stats": {
+    "before": 73,
+    "afterExact": 73,
+    "afterNearDup": 71,
+    "clusters": 0,
+    "afterCap": 60,
+    "priorEditions": 4
+  },
+  "items": [
+    {
+      "id": "16a2c30c990a3b7f055bd38bf13c5956796bb393",
+      "url": "https://arxiv.org/abs/2611.37305",
+      "canonicalUrl": "https://arxiv.org/abs/2611.37305",
+      "title": "Unmix Drift: Component-Wise Drift Representation for Online Time Series Forecasting under Delayed Feedback",
+      "source": "arXiv cs.AI",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": "Jierui Li, Zhuodong Liu, Weidong Tang, Jixian Liu, Shuning Zhang, Zhi Zheng, Lingxing Kong",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "arXiv cs.AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "1e8202a2a8cd2198e600c116f0969be5f4cf9e35",
+      "url": "https://arxiv.org/abs/2611.36935",
+      "canonicalUrl": "https://arxiv.org/abs/2611.36935",
+      "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+      "source": "arXiv cs.AI",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": "Jue Hou, Chengyi Yang, Renxu Bao, Zhishang Xiang, Junnan Zhu, Delai Qiu, Yining Wang, Shengping Liu, Jinsong Su",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "arXiv cs.AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "2e976360000d5eb4543c10f25b61ed011f80959e",
+      "url": "https://arxiv.org/abs/2611.35819",
+      "canonicalUrl": "https://arxiv.org/abs/2611.35819",
+      "title": "The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated Algorithm Design",
+      "source": "arXiv cs.AI",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": "Yuefeng Xu, Rui Zhong, Jun Yu",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "arXiv cs.AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "2f954feb0a2a4de11793344d24184b1ade885793",
+      "url": "https://arxiv.org/abs/2611.37682",
+      "canonicalUrl": "https://arxiv.org/abs/2611.37682",
+      "title": "Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation",
+      "source": "arXiv cs.AI",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": "Donghang Lyu, Zichen Zhang, Oleh Dzyubachyk, Marius Staring",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "arXiv cs.AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "3c78ab1a665505f4e6fd00e7a2e2fcd1c726e97b",
+      "url": "https://arxiv.org/abs/2611.36339",
+      "canonicalUrl": "https://arxiv.org/abs/2611.36339",
+      "title": "How Good Are Coding Agents at Automatic Algorithm Design?",
+      "source": "arXiv cs.AI",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": "Haoze Lv, Shaofeng Zhang, Shengcai Liu, Ke Tang",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "arXiv cs.AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "40d3a4ddad688833b764bfa3b92c6dc92967823d",
+      "url": "https://arxiv.org/abs/2611.36150",
+      "canonicalUrl": "https://arxiv.org/abs/2611.36150",
+      "title": "Machine Learning-Driven RAG System Design",
+      "source": "arXiv cs.AI",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": "Anastasia Orlova, Nina Gubina, Aleksei Dmitrenko, Arsen Sarkisyan, Nikita Vetoshkin, Anastasiia Gorbunova, et al.",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "arXiv cs.AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "4b09bd6b097a920a6df2ba136df2b072cb779375",
+      "url": "https://arxiv.org/abs/2611.36904",
+      "canonicalUrl": "https://arxiv.org/abs/2611.36904",
+      "title": "Paper2Skill: Compiling Jailbreak Research into Reusable and Evidence-Grounded Evaluation Skills",
+      "source": "arXiv cs.AI",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": "Haoran Wu, Guan Wang, Xikang Yang, Wenjie Xiao, Fan Yang, Yong Peng",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "arXiv cs.AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "4e69c7142089751fad393e150f1f23cc94ef32d3",
+      "url": "https://arxiv.org/abs/2611.35380",
+      "canonicalUrl": "https://arxiv.org/abs/2611.35380",
+      "title": "Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It",
+      "source": "arXiv cs.AI",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": "Yuhan Xia, Jinming Zhang, Yucheng Lin, Yunfei Long, Massimo Poesio",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "arXiv cs.AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "f0bf8367075db80d6c8cddac0b8803b49b4a7505",
+      "url": "https://www.builder.io/blog/ai-finding-old-bugs",
+      "canonicalUrl": "https://builder.io/blog/ai-finding-old-bugs",
+      "title": "AI is finding old bugs faster than we're patching them",
+      "source": "Builder.io Blog",
+      "sourceTier": 1,
+      "categoryHint": "Tutorials",
+      "author": null,
+      "publishedAt": "2026-11-24T19:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Builder.io Blog"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "603aa2ae0e40598bfd1c04ed6b85e4b06a5d433a",
+      "url": "https://www.builder.io/blog/reverse-engineer-website",
+      "canonicalUrl": "https://builder.io/blog/reverse-engineer-website",
+      "title": "How to reverse engineer a website with AI",
+      "source": "Builder.io Blog",
+      "sourceTier": 1,
+      "categoryHint": "Tutorials",
+      "author": null,
+      "publishedAt": "2026-11-24T16:07:44Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Builder.io Blog"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "a3155ae0cd3a9805f27a2266014d4fec981df91c",
+      "url": "https://www.builder.io/blog/claude-skills-for-designers",
+      "canonicalUrl": "https://builder.io/blog/claude-skills-for-designers",
+      "title": "5 Best Claude Skills for Designers in 2026",
+      "source": "Builder.io Blog",
+      "sourceTier": 1,
+      "categoryHint": "Tutorials",
+      "author": null,
+      "publishedAt": "2026-11-24T16:07:44Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Builder.io Blog"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "f14a6f6dfd19f4cad2e8dfd115373335a579422a",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "canonicalUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "source": "Google DeepMind Blog",
+      "sourceTier": 1,
+      "categoryHint": "News",
+      "author": null,
+      "publishedAt": "2026-11-24T13:07:53Z",
+      "fetchedAt": "2026-11-30T11:08:45Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Google DeepMind Blog"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 4
+    },
+    {
+      "id": "3c6728c1bfd198791155e7911f8c578086a9a218",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "canonicalUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "source": "OpenAI News",
+      "sourceTier": 1,
+      "categoryHint": "News",
+      "author": null,
+      "publishedAt": "2026-11-24T13:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "OpenAI News"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 4
+    },
+    {
+      "id": "b51446408cf339eb3ea5ebc44994d6344bf74bde",
+      "url": "https://tldr.takara.ai/p/2611.32407",
+      "canonicalUrl": "https://tldr.takara.ai/p/2611.32407",
+      "title": "Every Edit Its Own Budget: Per-Instruction Token Freezing for Training-Free Acceleration of Multi-Edit Image Editing",
+      "source": "Hugging Face Daily Papers",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": null,
+      "publishedAt": "2026-11-24T11:09:33Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Hugging Face Daily Papers"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "61bc260091b32b50e95471a2769780ffb5bc95c6",
+      "url": "https://tldr.takara.ai/p/2611.32373",
+      "canonicalUrl": "https://tldr.takara.ai/p/2611.32373",
+      "title": "Metamorphic Testing of Learned Spatial Surrogates for Transit Accessibility",
+      "source": "Hugging Face Daily Papers",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": null,
+      "publishedAt": "2026-11-24T10:41:06Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Hugging Face Daily Papers"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "a7535599c9ee03a17121791c9f3b70eebf7d4be7",
+      "url": "https://tldr.takara.ai/p/2611.31877",
+      "canonicalUrl": "https://tldr.takara.ai/p/2611.31877",
+      "title": "Don't Miss the Forest for the Trees: Zero-Shot Skeleton Action Recognition with Hyperbolic Hierarchical Semantic Prototypes",
+      "source": "Hugging Face Daily Papers",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": null,
+      "publishedAt": "2026-11-24T03:34:13Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Hugging Face Daily Papers"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "61603e408519d8af9f535a406b0f9214de8dbe4f",
+      "url": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+      "canonicalUrl": "https://figma.com/blog/introducing-figma-agent-in-figjam-and-slides",
+      "title": "The Figma agent is now available in FigJam and Slides",
+      "source": "Figma Blog",
+      "sourceTier": 1,
+      "categoryHint": "Tools & Releases",
+      "author": null,
+      "publishedAt": "2026-11-23T20:54:00Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Figma Blog"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 4
+    },
+    {
+      "id": "c561c1899f7b771cfca4ede22992ede97c5941f1",
+      "url": "https://tldr.takara.ai/p/2611.31522",
+      "canonicalUrl": "https://tldr.takara.ai/p/2611.31522",
+      "title": "One Step, Four Clocks: How GUI Agents Fall Out of Step",
+      "source": "Hugging Face Daily Papers",
+      "sourceTier": 1,
+      "categoryHint": "Research",
+      "author": null,
+      "publishedAt": "2026-11-23T20:28:04Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Hugging Face Daily Papers"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "32cd196545f6b9dd495f2c4fa9305ca6619a97f6",
+      "url": "https://www.builder.io/blog/agent-native-hackathon-winners",
+      "canonicalUrl": "https://builder.io/blog/agent-native-hackathon-winners",
+      "title": "Meet the Agent-Native hackathon winners",
+      "source": "Builder.io Blog",
+      "sourceTier": 1,
+      "categoryHint": "Tutorials",
+      "author": null,
+      "publishedAt": "2026-11-23T19:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Builder.io Blog"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "4faaa3acd738f3c503b26545cf6df31c6a91f553",
+      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+      "canonicalUrl": "https://simonwillison.net/2026/Nov/26/hn-50651685",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "source": "Simon Willison",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": null,
+      "publishedAt": "2026-11-26T05:08:46Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": 692,
+        "hnComments": 552,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 2
+      },
+      "mergedSources": [
+        "Hacker News: artificial intelligence",
+        "Simon Willison"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 7
+    },
+    {
+      "id": "a5c74c4bfcbc2c9dac7d5a52cbef58726f13f2d1",
+      "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+      "canonicalUrl": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+      "title": "What working with AI is doing to us",
+      "source": "UX Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Fabricio Teixeira",
+      "publishedAt": "2026-11-28T11:48:55Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 2
+      },
+      "mergedSources": [
+        "Sidebar",
+        "UX Collective"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 4
+    },
+    {
+      "id": "67015a792165af3064e54d3a63b4d11501d94a2b",
+      "url": "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
+      "canonicalUrl": "https://creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
+      "title": "ChatGPT's optical illusion ads give the wrong message about AI",
+      "source": "Creative Bloq",
+      "sourceTier": 2,
+      "categoryHint": "News",
+      "author": "Joe Foley",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Creative Bloq"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "bd47087ce50da6998edb5c4b7a2eeac49d24ad84",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "canonicalUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "source": "TechCrunch: AI",
+      "sourceTier": 2,
+      "categoryHint": "Business",
+      "author": "Jagmeet Singh",
+      "publishedAt": "2026-11-29T15:36:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "TechCrunch: AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 3
+    },
+    {
+      "id": "70c33fa9063b953280ac2d5f3124a13e4e026724",
+      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+      "canonicalUrl": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+      "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+      "source": "UX Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Matt Jedraszczyk",
+      "publishedAt": "2026-11-28T10:08:00Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Collective"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "cc2646aaf051069822484408cbdc05afcb0c81ba",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "canonicalUrl": "https://theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "source": "The Verge: AI",
+      "sourceTier": 2,
+      "categoryHint": "News",
+      "author": "Allison Johnson",
+      "publishedAt": "2026-11-27T14:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "The Verge: AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 3
+    },
+    {
+      "id": "b6f7e92511f304fc5cae978680d96b6474c8faa1",
+      "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
+      "canonicalUrl": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
+      "title": "How I use AI as a solo designer",
+      "source": "UX Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Teisanu Tudor",
+      "publishedAt": "2026-11-27T11:22:26Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Collective"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "bce7db2f754d6126f4e9f4ac63f5a630712d9d58",
+      "url": "https://www.designsystemscollective.com/beyond-components-exploring-atlassians-approach-to-building-ai-ready-design-systems-c066585bcdc0?source=rss----dbd299f90c1d---4",
+      "canonicalUrl": "https://designsystemscollective.com/beyond-components-exploring-atlassians-approach-to-building-ai-ready-design-systems-c066585bcdc0?source=rss----dbd299f90c1d---4",
+      "title": "Beyond Components: Exploring Atlassian’s Approach to Building AI-Ready Design Systems",
+      "source": "Design Systems Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Pir Ahmed",
+      "publishedAt": "2026-11-26T14:25:31Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Design Systems Collective"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "d0c4ed32cefb2d58295d25ef59ecf5ca464222ef",
+      "url": "https://www.designsystemscollective.com/checking-figma-colour-contrast-in-dark-mode-with-claude-9310ed8aa1fe?source=rss----dbd299f90c1d---4",
+      "canonicalUrl": "https://designsystemscollective.com/checking-figma-colour-contrast-in-dark-mode-with-claude-9310ed8aa1fe?source=rss----dbd299f90c1d---4",
+      "title": "Checking Figma Colour Contrast in Dark Mode with Claude",
+      "source": "Design Systems Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Ben Ellis",
+      "publishedAt": "2026-11-26T09:00:10Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Design Systems Collective"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "b2548e36e03e73aa0ff9b970e926b51ebaa753f1",
+      "url": "https://www.designsystemscollective.com/part-2-your-design-system-assumes-the-text-is-finished-ai-doesnt-172a59df297f?source=rss----dbd299f90c1d---4",
+      "canonicalUrl": "https://designsystemscollective.com/part-2-your-design-system-assumes-the-text-is-finished-ai-doesnt-172a59df297f?source=rss----dbd299f90c1d---4",
+      "title": "Part 2: Your Design System Assumes the Text Is Finished. AI Doesn’t.",
+      "source": "Design Systems Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Ryda Rashid",
+      "publishedAt": "2026-11-26T08:59:19Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Design Systems Collective"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "c1ff17938fbc6236f130b8cde4ddb41784a01658",
+      "url": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss----138adf9c44c---4",
+      "canonicalUrl": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss----138adf9c44c---4",
+      "title": "Future-proofing is dead and AI killed it",
+      "source": "UX Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Dan Maccarone",
+      "publishedAt": "2026-11-25T22:34:12Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Collective"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "a9ba02207a1651449f62161f4631534df6199d1b",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+      "canonicalUrl": "https://theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+      "title": "Has vibe coding made open source the new normal for synths?",
+      "source": "The Verge: AI",
+      "sourceTier": 2,
+      "categoryHint": "News",
+      "author": "Terrence O’Brien",
+      "publishedAt": "2026-11-25T13:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:46Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "The Verge: AI"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "ccc7fa36869f8cdb4d7407175373c6861b0fe69f",
+      "url": "https://jakobnielsenphd.substack.com/p/ai-ux-progress-rate",
+      "canonicalUrl": "https://jakobnielsenphd.substack.com/p/ai-ux-progress-rate",
+      "title": "What UX Tasks Will AI Be Able to Do, and When?",
+      "source": "Jakob Nielsen on UX",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-11-25T12:21:07Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Jakob Nielsen on UX"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "ef4b041fa3bbc3db85d27da361035dce18a4fee1",
+      "url": "https://www.fastcompany.com/91647554/coca-cola-ditched-the-ai-for-its-new-holiday-ad?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "canonicalUrl": "https://fastcompany.com/91647554/coca-cola-ditched-the-ai-for-its-new-holiday-ad?amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss&amp%3Butm_medium=feed&amp%3Butm_source=rss&partner=rss",
+      "title": "Coca-Cola ditched AI for its new holiday ad",
+      "source": "Fast Company: Design",
+      "sourceTier": 2,
+      "categoryHint": "News",
+      "author": "Hunter Schwarz",
+      "publishedAt": "2026-11-25T11:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Fast Company: Design"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "aec643d8fdc0522669044314d761163c0114b7e7",
+      "url": "https://www.designsystemscollective.com/how-product-teams-build-with-an-ai-native-design-system-959e443ada22?source=rss----dbd299f90c1d---4",
+      "canonicalUrl": "https://designsystemscollective.com/how-product-teams-build-with-an-ai-native-design-system-959e443ada22?source=rss----dbd299f90c1d---4",
+      "title": "How product teams build with an AI-native design system",
+      "source": "Design Systems Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Melina Kukkasela",
+      "publishedAt": "2026-11-24T18:37:21Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Design Systems Collective"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "f57a5aeac021caafdffc207ec9898058d7035fc0",
+      "url": "https://www.fastcompany.com/91634509/stacey-mccormick-aerie-brands-that-matter-2026-ai-real-image-pamela-anderson?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "canonicalUrl": "https://fastcompany.com/91634509/stacey-mccormick-aerie-brands-that-matter-2026-ai-real-image-pamela-anderson?amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss&amp%3Butm_medium=feed&amp%3Butm_source=rss&partner=rss",
+      "title": "Stacey McCormick is updating Aerie’s commitment to authenticity for the AI age",
+      "source": "Fast Company: Design",
+      "sourceTier": 2,
+      "categoryHint": "News",
+      "author": "Elizabeth Segran",
+      "publishedAt": "2026-11-24T12:00:00Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Fast Company: Design"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 3
+    },
+    {
+      "id": "0d2ba78c76c314df89b20fe670a08d76d5e0951f",
+      "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261123",
+      "canonicalUrl": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261123",
+      "title": "UX Roundup: What’s UX? | UX Trails Developers in AI | Superintelligence | Microsoft IQ | Discoverability | Paid AI Beats Free AI | Context | What Images Users Want | Smell UI | Discreet Communication",
+      "source": "Jakob Nielsen on UX",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Jakob Nielsen",
+      "publishedAt": "2026-11-23T12:21:58Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Jakob Nielsen on UX"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 3
+    },
+    {
+      "id": "23a5fc71174480d7d16b4c977925255964d53a65",
+      "url": "https://uxhassan.medium.com/google-says-ai-is-now-improving-itself-who-is-left-to-check-the-work-4552c461f748?source=rss------ai_design-5",
+      "canonicalUrl": "https://uxhassan.medium.com/google-says-ai-is-now-improving-itself-who-is-left-to-check-the-work-4552c461f748?source=rss------ai_design-5",
+      "title": "Google says AI is now improving itself. Who is left to check the work?",
+      "source": "Medium: ai-design tag",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Hassan Mushtaq",
+      "publishedAt": "2026-11-30T10:11:20Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Medium: ai-design tag"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "87f2119e50738a5b322978ced47d271cb94c33c0",
+      "url": "https://bit.ly/side-chr1",
+      "canonicalUrl": "https://bit.ly/side-chr1",
+      "title": "Live session on how OpenAI ships to a billion users",
+      "source": "Sidebar",
+      "sourceTier": 3,
+      "categoryHint": "News",
+      "author": null,
+      "publishedAt": "2026-11-30T08:08:00Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Sidebar"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "a2e9dee5fb857663588ad6d2b87b20b51061dffb",
+      "url": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/",
+      "canonicalUrl": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion",
+      "title": "The AI illusion",
+      "source": "Sidebar",
+      "sourceTier": 3,
+      "categoryHint": "News",
+      "author": null,
+      "publishedAt": "2026-11-30T08:05:45Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Sidebar"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "f5ab90da84e6e6c3676e0c9279441551e8371335",
+      "url": "https://medium.com/design-bootcamp/are-virtual-assistant-jobs-gone-with-claude-duet-814d42e61437?source=rss----48e972f5c24e---4",
+      "canonicalUrl": "https://medium.com/design-bootcamp/are-virtual-assistant-jobs-gone-with-claude-duet-814d42e61437?source=rss----48e972f5c24e---4",
+      "title": "Are Virtual Assistant Jobs Gone With Claude Duet?",
+      "source": "Bootcamp (UX publication)",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Muhammad Usama Qaisar",
+      "publishedAt": "2026-11-29T22:08:32Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Bootcamp (UX publication)"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "f3e8c68eb1dbc7930b944a4a0ce7b09727593fa7",
+      "url": "https://medium.com/design-bootcamp/new-chatgpt-features-worth-trying-2026-b9bc1350d8be?source=rss----48e972f5c24e---4",
+      "canonicalUrl": "https://medium.com/design-bootcamp/new-chatgpt-features-worth-trying-2026-b9bc1350d8be?source=rss----48e972f5c24e---4",
+      "title": "5 new ChatGPT features worth trying in 2026",
+      "source": "Bootcamp (UX publication)",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Herajeng Gustiayu",
+      "publishedAt": "2026-11-29T15:12:40Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Bootcamp (UX publication)"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "e76f636448d5f14c41630f8e1c45d6deac417b1e",
+      "url": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca?source=rss----48e972f5c24e---4",
+      "canonicalUrl": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca?source=rss----48e972f5c24e---4",
+      "title": "Surviving the AI-built prototype — Part 1: how to triage chaos when the boss vibe codes",
+      "source": "Bootcamp (UX publication)",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Kosala Liyanage",
+      "publishedAt": "2026-11-29T09:55:15Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Bootcamp (UX publication)"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "1ab0a3298085d8b53458f4de912eb2172ff074ee",
+      "url": "https://medium.com/design-bootcamp/vibe-coded-apps-didnt-lower-the-bar-they-just-arrived-after-it-was-already-low-df5799059ac6?source=rss----48e972f5c24e---4",
+      "canonicalUrl": "https://medium.com/design-bootcamp/vibe-coded-apps-didnt-lower-the-bar-they-just-arrived-after-it-was-already-low-df5799059ac6?source=rss----48e972f5c24e---4",
+      "title": "Vibe-Coded Apps Didn’t Lower the Bar. They Just Arrived After It Was Already Low.",
+      "source": "Bootcamp (UX publication)",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "1 Pouria Dev",
+      "publishedAt": "2026-11-28T22:34:28Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Bootcamp (UX publication)"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "30b190601e70272cd9458d1179b47e4d15a312f1",
+      "url": "https://medium.com/design-bootcamp/beyond-prompting-ai-concepts-every-product-designer-should-understand-47bb57e9f914?source=rss----48e972f5c24e---4",
+      "canonicalUrl": "https://medium.com/design-bootcamp/beyond-prompting-ai-concepts-every-product-designer-should-understand-47bb57e9f914?source=rss----48e972f5c24e---4",
+      "title": "Beyond Prompting: AI Concepts Every Product Designer Should Understand",
+      "source": "Bootcamp (UX publication)",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Tejj",
+      "publishedAt": "2026-11-28T17:37:18Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Bootcamp (UX publication)"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "b50beb7e64be1af31495cf5726fb9c698ffa2261",
+      "url": "https://medium.com/@foduuindia/beyond-templates-how-ai-driven-design-is-personalizing-the-2026-shopping-journey-fa69f247a101?source=rss------ai_design-5",
+      "canonicalUrl": "https://medium.com/@foduuindia/beyond-templates-how-ai-driven-design-is-personalizing-the-2026-shopping-journey-fa69f247a101?source=rss------ai_design-5",
+      "title": "Beyond Templates: How AI-Driven Design Is Personalizing the 2026 Shopping Journey",
+      "source": "Medium: ai-design tag",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Foduu",
+      "publishedAt": "2026-11-28T10:17:44Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Medium: ai-design tag"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "a100ada023a25aa9a836b25d4a5a2fb26466d089",
+      "url": "https://medium.com/@linhduy/teaching-a-machine-to-squint-4b0533bbfd36?source=rss------ai_design-5",
+      "canonicalUrl": "https://medium.com/@linhduy/teaching-a-machine-to-squint-4b0533bbfd36?source=rss------ai_design-5",
+      "title": "Teaching a machine to squint",
+      "source": "Medium: ai-design tag",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Linh Tran",
+      "publishedAt": "2026-11-27T15:10:26Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Medium: ai-design tag"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "4b8ea2b3e69dd5496ca48c0db1b39571c5b8a3f9",
+      "url": "https://uxplanet.org/claude-code-2-0-best-practices-1029353b3c9a?source=rss----819cc2aaeee0---4",
+      "canonicalUrl": "https://uxplanet.org/claude-code-2-0-best-practices-1029353b3c9a?source=rss----819cc2aaeee0---4",
+      "title": "Claude Code 2.0 Best Practices",
+      "source": "UX Planet",
+      "sourceTier": 3,
+      "categoryHint": "Tutorials",
+      "author": "Nick Babich",
+      "publishedAt": "2026-11-27T12:59:14Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Planet"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 2
+    },
+    {
+      "id": "f4f3ac21dac08b67a8c8c5ab6af48dbe9fba0049",
+      "url": "https://medium.com/@GenAnywhere.3d.modeling/an-empty-drive-in-two-ai-tools-and-a-zoning-meeting-0ceccc53af9b?source=rss------ai_design-5",
+      "canonicalUrl": "https://medium.com/@GenAnywhere.3d.modeling/an-empty-drive-in-two-ai-tools-and-a-zoning-meeting-0ceccc53af9b?source=rss------ai_design-5",
+      "title": "An Empty Drive-In, Two AI Tools, and a Zoning Meeting",
+      "source": "Medium: ai-design tag",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Future Built AI",
+      "publishedAt": "2026-11-27T09:11:19Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Medium: ai-design tag"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "d646d0820a3d50b449d158e32405f10c51f38070",
+      "url": "https://medium.com/@xidai893/atelier-ai-drew-it-the-kiln-still-has-to-agree-443d403cc6c7?source=rss------ai_design-5",
+      "canonicalUrl": "https://medium.com/@xidai893/atelier-ai-drew-it-the-kiln-still-has-to-agree-443d403cc6c7?source=rss------ai_design-5",
+      "title": "Atelier｜AI Drew It. The Kiln Still Has to Agree",
+      "source": "Medium: ai-design tag",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Lucyan",
+      "publishedAt": "2026-11-27T06:03:03Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Medium: ai-design tag"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "dd0121ed29f00287ae8ea8318c9ae93d5b9a1a10",
+      "url": "https://uxplanet.org/mcp-2-0-the-biggest-mcp-upgrade-yet-just-dropped-e295e32b687a?source=rss----819cc2aaeee0---4",
+      "canonicalUrl": "https://uxplanet.org/mcp-2-0-the-biggest-mcp-upgrade-yet-just-dropped-e295e32b687a?source=rss----819cc2aaeee0---4",
+      "title": "MCP 2.0: The BIGGEST MCP Upgrade Yet Just Dropped",
+      "source": "UX Planet",
+      "sourceTier": 3,
+      "categoryHint": "Tutorials",
+      "author": "Nick Babich",
+      "publishedAt": "2026-11-26T14:04:25Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Planet"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 2
+    },
+    {
+      "id": "fb482b3096d367bbfb23283c2ec58cd6be1c819b",
+      "url": "https://medium.com/@lzynb1461648018/will-ai-replace-architects-task-automation-and-professional-judgment-cd1499a16c5f?source=rss------ai_design-5",
+      "canonicalUrl": "https://medium.com/@lzynb1461648018/will-ai-replace-architects-task-automation-and-professional-judgment-cd1499a16c5f?source=rss------ai_design-5",
+      "title": "Will AI Replace Architects? Task Automation and Professional Judgment",
+      "source": "Medium: ai-design tag",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "DODOYOYO",
+      "publishedAt": "2026-11-26T06:02:10Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Medium: ai-design tag"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "1996d27333a11891de0b97341a6ab603b0023bf8",
+      "url": "https://uxplanet.org/claude-ship-can-ship-your-product-05c316808de5?source=rss----819cc2aaeee0---4",
+      "canonicalUrl": "https://uxplanet.org/claude-ship-can-ship-your-product-05c316808de5?source=rss----819cc2aaeee0---4",
+      "title": "Claude Ship Can Ship Your Product",
+      "source": "UX Planet",
+      "sourceTier": 3,
+      "categoryHint": "Tutorials",
+      "author": "Nick Babich",
+      "publishedAt": "2026-11-25T18:41:48Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Planet"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "a97de1ba03eaf25eaf608b34622878cc3a95a587",
+      "url": "https://uxplanet.org/right-way-to-create-a-new-skill-for-claude-code-0bbd93e40082?source=rss----819cc2aaeee0---4",
+      "canonicalUrl": "https://uxplanet.org/right-way-to-create-a-new-skill-for-claude-code-0bbd93e40082?source=rss----819cc2aaeee0---4",
+      "title": "RIGHT Way to Create a New Skill for Claude Code",
+      "source": "UX Planet",
+      "sourceTier": 3,
+      "categoryHint": "Tutorials",
+      "author": "Nick Babich",
+      "publishedAt": "2026-11-25T12:41:56Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Planet"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 2
+    },
+    {
+      "id": "05bf2cc9a557d74d3ba17ac7f2057b1d926b5bcb",
+      "url": "https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4",
+      "canonicalUrl": "https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4",
+      "title": "The attack of the giant AI design slop monster",
+      "source": "Sidebar",
+      "sourceTier": 3,
+      "categoryHint": "News",
+      "author": null,
+      "publishedAt": "2026-11-25T09:07:42Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Sidebar"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "c321a1164702c253fdbb0ddb41415fde28f6f91c",
+      "url": "https://generativeloaders.com/",
+      "canonicalUrl": "https://generativeloaders.com",
+      "title": "Generative Loaders",
+      "source": "Sidebar",
+      "sourceTier": 3,
+      "categoryHint": "News",
+      "author": null,
+      "publishedAt": "2026-11-25T09:06:57Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Sidebar"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "45408bd1b256561122c0c5cd5edea86feafdc942",
+      "url": "https://medium.com/@lzynb1461648018/10-best-midjourney-alternatives-choose-by-workflow-licensing-and-control-08eb64b965e0?source=rss------ai_design-5",
+      "canonicalUrl": "https://medium.com/@lzynb1461648018/10-best-midjourney-alternatives-choose-by-workflow-licensing-and-control-08eb64b965e0?source=rss------ai_design-5",
+      "title": "10 Best Midjourney Alternatives: Choose by Workflow, Licensing, and Control",
+      "source": "Medium: ai-design tag",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "DODOYOYO",
+      "publishedAt": "2026-11-25T08:54:07Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Medium: ai-design tag"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "aae629f8ea108615598044b0b057219a5a86efee",
+      "url": "https://medium.com/@ayushi.korde15/the-ai-fication-of-my-design-process-8c1713e35b70?source=rss------ai_design-5",
+      "canonicalUrl": "https://medium.com/@ayushi.korde15/the-ai-fication-of-my-design-process-8c1713e35b70?source=rss------ai_design-5",
+      "title": "The AI-fication of My Design Process",
+      "source": "Medium: ai-design tag",
+      "sourceTier": 3,
+      "categoryHint": "Opinion",
+      "author": "Ayushi Korde",
+      "publishedAt": "2026-11-25T03:23:29Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "Medium: ai-design tag"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": 1,
+      "preScore": 2
+    },
+    {
+      "id": "107fb2e6af4a47048ce5275b6796913cc433acae",
+      "url": "https://uxplanet.org/5-custom-themes-you-should-try-for-claude-code-d39ec7a47561?source=rss----819cc2aaeee0---4",
+      "canonicalUrl": "https://uxplanet.org/5-custom-themes-you-should-try-for-claude-code-d39ec7a47561?source=rss----819cc2aaeee0---4",
+      "title": "5 Custom Themes You Should Try for Claude Code",
+      "source": "UX Planet",
+      "sourceTier": 3,
+      "categoryHint": "Tutorials",
+      "author": "Nick Babich",
+      "publishedAt": "2026-11-24T12:57:55Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Planet"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": null,
+      "preScore": 2
+    },
+    {
+      "id": "f8689fe49f3cb5c0c601a70e6f424d60e9776f63",
+      "url": "https://uxplanet.org/fable-5-2-as-claude-ai-model-advisor-d0d342a19db3?source=rss----819cc2aaeee0---4",
+      "canonicalUrl": "https://uxplanet.org/fable-5-2-as-claude-ai-model-advisor-d0d342a19db3?source=rss----819cc2aaeee0---4",
+      "title": "Fable 5.2 as Claude AI Model Advisor",
+      "source": "UX Planet",
+      "sourceTier": 3,
+      "categoryHint": "Tutorials",
+      "author": "Nick Babich",
+      "publishedAt": "2026-11-23T21:06:20Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Planet"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": -0.25,
+      "preScore": 2
+    },
+    {
+      "id": "35f219ca143d4ad82d7929a7b6088067e26f972b",
+      "url": "https://uxplanet.org/anthropic-just-dropped-4-massive-claude-features-f79b130118f4?source=rss----819cc2aaeee0---4",
+      "canonicalUrl": "https://uxplanet.org/anthropic-just-dropped-4-massive-claude-features-f79b130118f4?source=rss----819cc2aaeee0---4",
+      "title": "Anthropic Just Dropped 4 MASSIVE Claude Features",
+      "source": "UX Planet",
+      "sourceTier": 3,
+      "categoryHint": "Tutorials",
+      "author": "Nick Babich",
+      "publishedAt": "2026-11-23T14:52:49Z",
+      "fetchedAt": "2026-11-30T11:08:47Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "mergedSources": [
+        "UX Planet"
+      ],
+      "clusterId": null,
+      "previouslyFeatured": false,
+      "trendDelta": -0.25,
+      "preScore": 2
+    }
+  ],
+  "clusters": []
+}

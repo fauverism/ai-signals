@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-08",
+  "batch": 1,
+  "items": [
+    {
+      "id": "dae8af6d855396c032214894da485b404d65cd67",
+      "scores": {
+        "importance": 7,
+        "trend": 4,
+        "novelty": 7,
+        "credibility": 9
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "image-generation",
+        "layers",
+        "google"
+      ],
+      "summary": "Google DeepMind announces Nano Banana 3, an image model with finer control over edits to existing images, including a layered approach to editing.",
+      "whyItMatters": "Layer-style edits in a generative model could slot into your retouching and comp work.",
+      "organization": "google"
+    },
+    {
+      "id": "681e416e3d0b2e26d3359a3f7fe17c50383b5d32",
+      "scores": {
+        "importance": 5,
+        "trend": 4,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "image-generation",
+        "layers"
+      ],
+      "summary": "TechCrunch reports Nano Banana 3 adds layers, aimed at professional image editing workflows.",
+      "whyItMatters": "Gives context on how pro editing tools may be affected.",
+      "organization": "google"
+    },
+    {
+      "id": "d87c08df8261d1406d7352e61dde7f068cf6ee67",
+      "scores": {
+        "importance": 4,
+        "trend": 4,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "News",
+      "tags": [
+        "image-generation"
+      ],
+      "summary": "ZDNET frames Nano Banana 3 as a possible rival to Photoshop for image editing.",
+      "whyItMatters": "A take on whether generative editing replaces your raster tools.",
+      "organization": "google"
+    },
+    {
+      "id": "dc82e89abe676064f117ccd9647bb691dbc7ee99",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 8
+      },
+      "category": "Tutorials",
+      "tags": [
+        "figma",
+        "designer-workflow"
+      ],
+      "summary": "A Figma post describes the AI tools a Figma product manager uses in daily work.",
+      "whyItMatters": "See which AI tools a product manager at Figma leans on.",
+      "organization": "figma"
+    },
+    {
+      "id": "217e5f8f1b67d4daa855f20517cc7312a7cd6851",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 8
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "lovable",
+        "ui-generation"
+      ],
+      "summary": "Lovable ships a redesigned Security view for projects built in its app generator.",
+      "whyItMatters": "Check the new view if you ship Lovable-built prototypes.",
+      "organization": "lovable"
+    },
+    {
+      "id": "1d719034957467ccc7ce5b699058fb7f61634126",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Research",
+      "tags": [
+        "gui-agents"
+      ],
+      "summary": "Preprint on cutting the cost of GUI agents by having them observe only a region of interest on screen.",
+      "whyItMatters": "Hints at cheaper agents that operate your interfaces.",
+      "organization": "arxiv"
+    },
+    {
+      "id": "26e93e1108f3561a4ecd7371dd7d3a9f70534023",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Research",
+      "tags": [
+        "gui-agents"
+      ],
+      "summary": "Preprint on automating symbolic verification for mobile GUI agents.",
+      "whyItMatters": "Background on how agents are checked on mobile UIs.",
+      "organization": "arxiv"
+    },
+    {
+      "id": "3b3ef621e7cff61dead3fa99ec14dd0044dc178e",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Research",
+      "tags": [
+        "gui-agents"
+      ],
+      "summary": "Preprint evaluating and repairing stored knowledge in GUI agents when the environment changes.",
+      "whyItMatters": "Shows why agents break when your UI changes.",
+      "organization": "arxiv"
+    },
+    {
+      "id": "63dd18772d58d4325518f5d68be6ff30548d9d1c",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 8
+      },
+      "category": "Tutorials",
+      "tags": [
+        "design-systems",
+        "figma"
+      ],
+      "summary": "Figma guide to keeping a design system from drifting away from what ships.",
+      "whyItMatters": "Practical steps to keep your system and code aligned.",
+      "organization": "figma"
+    },
+    {
+      "id": "5a91428378f4c4d185fe05e008b75759f34f61da",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 8
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "figma",
+        "agents"
+      ],
+      "summary": "Figma explains how it secures its multiplayer agent platform.",
+      "whyItMatters": "Useful context before letting agents edit shared files.",
+      "organization": "figma"
+    },
+    {
+      "id": "c8e49425675e51a181cd839b5d4ac4a4e7a737e3",
+      "scores": {
+        "importance": 5,
+        "trend": 4,
+        "novelty": 2,
+        "credibility": 7
+      },
+      "category": "Opinion",
+      "tags": [
+        "ui-generation",
+        "ux-patterns"
+      ],
+      "summary": "Simon Willison writes about recurring visual and interaction tells in LLM-generated interfaces; the post drew heavy discussion on Hacker News.",
+      "whyItMatters": "A checklist of tells to fix in generated UI before it ships.",
+      "organization": "simon-willison"
+    },
+    {
+      "id": "eaec70b06c65be23806a4dc8a82569615ea87cd7",
+      "scores": {
+        "importance": 2,
+        "trend": 1,
+        "novelty": 2,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "UX Collective roundup covering disagreement in design, embracing AI and 2026 design awards.",
+      "whyItMatters": "A light read on where design practice is heading.",
+      "organization": "ux-collective"
+    },
+    {
+      "id": "03593e33dced8ddc7d83227f1a92ca7c2cfa16db",
+      "scores": {
+        "importance": 6,
+        "trend": 0,
+        "novelty": 6,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "canva",
+        "agents"
+      ],
+      "summary": "Fast Company reports Canva is relaunching its AI efforts around a new agent called Cora.",
+      "whyItMatters": "A new agent may change how you work in Canva.",
+      "organization": "canva"
+    },
+    {
+      "id": "04e2ef1172e004b211bbb71b559da70ba18c7ffc",
+      "scores": {
+        "importance": 6,
+        "trend": 0,
+        "novelty": 6,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "canva",
+        "agents"
+      ],
+      "summary": "The Verge reports Canva's new AI agent can design across the whole platform.",
+      "whyItMatters": "Try whether it handles multi-step design tasks.",
+      "organization": "canva"
+    },
+    {
+      "id": "2e96f8920ce6c14de6ee5d1709c4095398929c95",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "News",
+      "tags": [
+        "canva",
+        "agents"
+      ],
+      "summary": "Creative Bloq covers the Canva AI assistant launch and asks if it helps the company after a hard year.",
+      "whyItMatters": "Gives business context on Canva's AI bet.",
+      "organization": "canva"
+    },
+    {
+      "id": "58019c7e2bace4cc957d5c229d68a99de9f79605",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "Business",
+      "tags": [
+        "canva",
+        "agents"
+      ],
+      "summary": "TechCrunch reports Canva launching Cora, a new AI assistant, following layoffs and slowing growth.",
+      "whyItMatters": "Shows the pressure behind AI moves in design tools.",
+      "organization": "canva"
+    },
+    {
+      "id": "618473a3088a525e0d77299f16237c4fb91a417f",
+      "scores": {
+        "importance": 5,
+        "trend": 1,
+        "novelty": 5,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "image-generation",
+        "design-leadership"
+      ],
+      "summary": "WIRED reports Google hired a former Apple designer to lead its AI art efforts.",
+      "whyItMatters": "Signals that design leadership is shaping image models.",
+      "organization": "google"
+    },
+    {
+      "id": "8dad6ba81cb5aa24f4622e87bd4602e58308b5ba",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "agents"
+      ],
+      "summary": "Essay arguing design systems should serve as infrastructure for agents, beyond component libraries.",
+      "whyItMatters": "Frames how to make your system usable by agents.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "1ce652b9d9ae298d3645caba4fe578031e9efa90",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems"
+      ],
+      "summary": "Personal essay relating wedding planning with AI to lessons about design systems.",
+      "whyItMatters": "A personal angle on systems thinking.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "bb2be3c32438d90ebe1b9356a72fbbf017b118ed",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 7
+      },
+      "category": "Tutorials",
+      "tags": [
+        "design-systems",
+        "documentation",
+        "agents"
+      ],
+      "summary": "Smashing Magazine guide to writing design system documentation so AI tools can use it.",
+      "whyItMatters": "Concrete steps to make your docs readable by agents.",
+      "organization": "smashing-magazine"
+    },
+    {
+      "id": "d2968d4e802919db7f6049dba571abe8a4543855",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-evals",
+        "designer-workflow"
+      ],
+      "summary": "UX Collective piece on what designers bring to AI evaluation work.",
+      "whyItMatters": "Argues for a design role in evaluating AI output.",
+      "organization": "ux-collective"
+    },
+    {
+      "id": "2cedaba090e7485c606ebe25da3d0aaa4f3f9bb7",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-research"
+      ],
+      "summary": "Jakob Nielsen roundup covering GUI history, AI shopping and prototype tools.",
+      "whyItMatters": "A broad skim of current UX topics.",
+      "organization": "nielsen-norman"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "193aadf62f1d98d72f8281612f141f392ad2eda2",
+      "reason": "off-beat"
+    },
+    {
+      "id": "2068965f5e581aae7d68b59d8dd8044e568b59c0",
+      "reason": "off-beat"
+    },
+    {
+      "id": "2d769a3a5e32b3b964c3c92b4c528dc6d83c766d",
+      "reason": "off-beat"
+    },
+    {
+      "id": "3114e66a9d424c7752f20bd0af1009e272bed254",
+      "reason": "off-beat"
+    },
+    {
+      "id": "373b32e3690cc2806fb6bb6f1b97aba2d483d4a6",
+      "reason": "off-beat"
+    },
+    {
+      "id": "1cf4cebc6bf6390cfbc923b50d26d72acd19bd15",
+      "reason": "marketing, off-beat"
+    },
+    {
+      "id": "931b86c8409e43705cda0e913498c838dba415c6",
+      "reason": "off-beat"
+    },
+    {
+      "id": "d4327896f5ce6dfe63b490a963d5a638ac205f50",
+      "reason": "off-beat"
+    }
+  ],
+  "clusterLabels": [
+    {
+      "id": "c-40de5dcebb",
+      "label": "Nano Banana 3 image editing"
+    }
+  ],
+  "fetches": []
+}

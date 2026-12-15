@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-08",
+  "batch": 2,
+  "items": [
+    {
+      "id": "c6f40078d1440fd0f3b525260db1d95563215010",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-patterns",
+        "agents"
+      ],
+      "summary": "Piece on designing the approval screen shown before an AI agent takes an action.",
+      "whyItMatters": "Pattern to apply when agents act on a user's behalf.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "f6c73f13c1cd8cbe8396ace1a1287ecf1b3056fe",
+      "scores": {
+        "importance": 2,
+        "trend": 1,
+        "novelty": 2,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "image-generation",
+        "advertising"
+      ],
+      "summary": "Creative Bloq on Coca-Cola avoiding another controversy over an AI-made Christmas ad.",
+      "whyItMatters": "Shows audience limits on AI visuals in branding.",
+      "organization": "coca-cola"
+    },
+    {
+      "id": "4f289d295e85341e2bb580811d3fd43858b22436",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "typography",
+        "ai-resistance"
+      ],
+      "summary": "Fast Company covers a font designed to scramble text for AI readers.",
+      "whyItMatters": "A craft-side response to AI scraping of type.",
+      "organization": "fast-company"
+    },
+    {
+      "id": "d3727e0d16ba92da1f508fbe27a26c91bc983413",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "figma",
+        "designer-workflow",
+        "claude"
+      ],
+      "summary": "A team describes moving its design work from Figma to Claude.",
+      "whyItMatters": "A case study on shifting design work into an AI tool.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "97a9a5190301a3b33b84fc0c99952990daf1710b",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "designer-workflow"
+      ],
+      "summary": "A designer describes building a design system with AI help.",
+      "whyItMatters": "A practitioner example of AI-assisted system building.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "13e152e64fb226b4acbcbbf4f80dd41431ab33a6",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-patterns",
+        "ai-toolbar"
+      ],
+      "summary": "UX pattern note on preserving the user's text selection when an AI toolbar opens.",
+      "whyItMatters": "A small interaction detail worth checking in your AI features.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "4266aaff2488027cb3b6de0923b9beb49e2578d2",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 6
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-research"
+      ],
+      "summary": "Jakob Nielsen roundup spanning interviews, AI shoppers and agent-facing sites.",
+      "whyItMatters": "A broad skim of current UX topics.",
+      "organization": "nielsen-norman"
+    },
+    {
+      "id": "bd3bf8e8b7ecf29bd41c7fbea953de8447f7654c",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "figma-mcp",
+        "designer-workflow"
+      ],
+      "summary": "A write-up on what a team without engineers learned using Figma MCP.",
+      "whyItMatters": "Real-world lessons on Figma MCP for non-engineering teams.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "6815ea394a98b8cdc415e13f2b85478470c7d68d",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "agents",
+        "documentation"
+      ],
+      "summary": "An experiment giving an AI agent two versions of component docs and comparing what it built.",
+      "whyItMatters": "Evidence on how doc style affects agent output.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "9784eac6f7163027e33ac7f08215bc1138944fe2",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ui-generation",
+        "usability"
+      ],
+      "summary": "Opinion piece asking whether AI-generated UI that looks finished is actually usable.",
+      "whyItMatters": "A prompt to test generated screens for usability.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "d8a40b5ed443bf9666e1e475228b9446e2f11080",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "onboarding",
+        "designer-workflow"
+      ],
+      "summary": "A designer's case study using AI to redesign an app onboarding flow.",
+      "whyItMatters": "A worked example of AI in a redesign.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "776a99f0b2df1c75a4e589914eb1a1c65da0682d",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "branding",
+        "designer-workflow"
+      ],
+      "summary": "Essay on which parts of branding work get automated with AI and which stay human.",
+      "whyItMatters": "Helps decide what to hand off in branding work.",
+      "organization": "medium"
+    },
+    {
+      "id": "be834150817de30180f787d5c84214ed3c1d27db",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-role"
+      ],
+      "summary": "Essay on design losing influence in organizations just as AI raises its value.",
+      "whyItMatters": "Fuel for the conversation about the design role.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "1b6fb9b375af5b8602f3dbfc76dda3b82845f456",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "News",
+      "tags": [
+        "css",
+        "migration"
+      ],
+      "summary": "Note on migrating CSS using AI.",
+      "whyItMatters": "Look at whether AI can handle your stylesheet migrations.",
+      "organization": "sidebar"
+    },
+    {
+      "id": "eab3dd870d8343ea8bb318feabee5244f0c5818a",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "prototyping",
+        "ux"
+      ],
+      "summary": "Part two of a series on rebuilding UX foundations after an AI-built prototype.",
+      "whyItMatters": "Helps turn AI prototypes into proper UX.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "a1bd952cc7168956dceff9c0a8a1c097154d2040",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-research"
+      ],
+      "summary": "Piece on using AI to prepare for real user research.",
+      "whyItMatters": "Ideas for using AI in research prep.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "7a70bb0886bcbd5489852743f20afba61b738d32",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-role"
+      ],
+      "summary": "Essay arguing that judgment decides outcomes when building is cheap.",
+      "whyItMatters": "A view on where designers add value.",
+      "organization": "medium"
+    },
+    {
+      "id": "dbc5960a2a015ced6428348cada119bfcaf474a8",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "agents"
+      ],
+      "summary": "Essay arguing a design system now serves as instructions for machines.",
+      "whyItMatters": "Another angle on agent-readable systems.",
+      "organization": "medium"
+    },
+    {
+      "id": "35949d79f90345b3a76f9e4c5b18dd35fb2a72d1",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "News",
+      "tags": [
+        "product-design"
+      ],
+      "summary": "Sidebar link on product design in an AI world.",
+      "whyItMatters": "A short pointer to current debate.",
+      "organization": "sidebar"
+    },
+    {
+      "id": "05f3a1ef99678f6ed81ca538f3ae00a9eda6d249",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "News",
+      "tags": [
+        "google",
+        "search-ux"
+      ],
+      "summary": "Sidebar link on designing Google for the AI era.",
+      "whyItMatters": "Look at how a major product is rethinking its UI.",
+      "organization": "google"
+    },
+    {
+      "id": "8376fb2300d24915987e54bdf46e33969aaa1f92",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Tutorials",
+      "tags": [
+        "workshops",
+        "designer-workflow"
+      ],
+      "summary": "Guide to running an AI-powered workshop.",
+      "whyItMatters": "A format to try with your team.",
+      "organization": "medium"
+    },
+    {
+      "id": "658f01dc7b2f86844fa1a24597d6b37be7c28b07",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Tutorials",
+      "tags": [
+        "google-stitch",
+        "ui-generation"
+      ],
+      "summary": "Walkthrough of using Google Stitch to generate a website design.",
+      "whyItMatters": "A starter path for trying Stitch.",
+      "organization": "google"
+    },
+    {
+      "id": "c5b906c49647003166a447e7130674d8832765bc",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-patterns",
+        "agents"
+      ],
+      "summary": "Piece on designing when an AI agent should stop and ask first.",
+      "whyItMatters": "A design question for any agentic feature.",
+      "organization": "medium"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "b95428647267e4cd822f2cb578fe1e0917725e8b",
+      "reason": "off-beat"
+    },
+    {
+      "id": "8245209dd9fd2fce2510e634f7cd01cd9ed0abb0",
+      "reason": "off-beat"
+    },
+    {
+      "id": "9633a092dfd9fcef85aa927ab928d289ccf17947",
+      "reason": "off-beat"
+    },
+    {
+      "id": "0c634642513553365f8b47fb5677cbbce0add0e2",
+      "reason": "off-beat"
+    },
+    {
+      "id": "05b3a6eed162b41c3a2cc38f34ac09cd03ceb5c9",
+      "reason": "listicle, off-beat"
+    },
+    {
+      "id": "7ac4e27a9ea12bab13d296bf69e617ae4db85b6b",
+      "reason": "off-beat"
+    },
+    {
+      "id": "c06f2fd43fa33c76606966ad349532fab0ff8ae9",
+      "reason": "off-beat"
+    }
+  ],
+  "clusterLabels": [],
+  "fetches": []
+}
