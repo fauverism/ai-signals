@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-21",
+  "batch": 3,
+  "items": [
+    {
+      "id": "92634cf9d3976df15a197940cc9516dce0cdaee3",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "News",
+      "tags": [
+        "agents"
+      ],
+      "summary": "A Sidebar-linked item on evidence from scaling agents at Anthropic.",
+      "whyItMatters": "Context on running agents at scale.",
+      "organization": "anthropic"
+    },
+    {
+      "id": "0dd7ea6b5c3f093a60598713333e5b12f59f1bdd",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "News",
+      "tags": [
+        "ai-ux"
+      ],
+      "summary": "A Sidebar link on AI that does not tell users what they need to hear.",
+      "whyItMatters": "Relevant to tone and honesty in AI interfaces.",
+      "organization": "sidebar"
+    },
+    {
+      "id": "6adb1f8dc86ab1dec4df32be7e83471b764078b6",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "A post listing AI workflows the author thinks matter for 2027.",
+      "whyItMatters": "Light read on skills to build.",
+      "organization": "medium"
+    },
+    {
+      "id": "f779730bc59cf299e7409a06fcc66569798d5110",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-ux",
+        "personality"
+      ],
+      "summary": "An essay on AI assistant personality problems.",
+      "whyItMatters": "Considerations for conversational interface tone.",
+      "organization": "medium"
+    },
+    {
+      "id": "45885927bd74ec57ff86df4982cb15a94f936557",
+      "scores": {
+        "importance": 5,
+        "trend": 1,
+        "novelty": 5,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "agent-skills",
+        "design-harness",
+        "designer-workflow"
+      ],
+      "summary": "A post asking what a design harness is for working with AI agents.",
+      "whyItMatters": "Concept to explore for structuring agent design work.",
+      "organization": "medium"
+    },
+    {
+      "id": "234da2f9bb9ab94a4c0f99c4e9c700a1bfc0fa7f",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 3
+      },
+      "category": "Tutorials",
+      "tags": [
+        "claude",
+        "agent-tooling"
+      ],
+      "summary": "A UX Planet tutorial on getting more out of Claude Code.",
+      "whyItMatters": "Tips if you design in code with agents.",
+      "organization": "ux planet"
+    },
+    {
+      "id": "24fa774343fed09ca5e97161a236161405a197a2",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 3
+      },
+      "category": "Tutorials",
+      "tags": [
+        "claude",
+        "projects"
+      ],
+      "summary": "A UX Planet piece on Claude Projects 2.0.",
+      "whyItMatters": "Overview of project features you might use.",
+      "organization": "anthropic"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "0d8b2b7781bf52e75bf34fb55a4217e1da5948fa",
+      "reason": "off-beat"
+    },
+    {
+      "id": "d773ea226e916c011c407cc42d10ef0825eb40cb",
+      "reason": "listicle"
+    },
+    {
+      "id": "d11326462df958cb3f9abd8456af92caf66ac149",
+      "reason": "listicle"
+    },
+    {
+      "id": "2bf456fea179849f1057ade99906df66fe6b1d40",
+      "reason": "listicle"
+    }
+  ],
+  "clusterLabels": [],
+  "fetches": []
+}

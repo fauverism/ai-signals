@@ -1,54 +1,93 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T11:08:39Z",
-  "editorNote": "Agents moved closer to the tools designers already use this week. Gemini in Chrome can now apply saved AI skills on its own, WIRED covers startups building harnesses for creative apps, and Canva relaunched its AI push around an agent called Cora. The other thread is preparation: two pieces on making design system documentation readable by AI, which looks like the practical way to get on-brand generated UI.",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T11:09:55Z",
+  "editorNote": "Design tools kept moving toward agents. Figma shipped nine agent updates and a plugin inside ChatGPT, Google described a more helpful creative agent in Flow, and Lovable added native mobile app generation. The counterweight is quality: Smashing Magazine on the accessibility debt of vibe coding, and several design-system writers asking whether AI-built UI really reuses your components.",
   "lead": {
-    "id": "462c3e4ce92da2abeb0eb0f7b2d2720ef26f84b0",
-    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "canonicalUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "source": "TechCrunch: AI",
-    "sourceTier": 2,
-    "categoryHint": "Business",
-    "author": "Aisha Malik",
-    "publishedAt": "2026-12-10T18:49:39Z",
-    "fetchedAt": "2026-12-14T11:07:41Z",
+    "id": "116f61e384eaefda5fca656db66ea69593eace5c",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+    "title": "A more helpful creative agent in Google Flow",
+    "source": "Google AI (The Keyword)",
+    "sourceTier": 1,
+    "categoryHint": "News",
+    "author": "Anika Ahluwalia",
+    "publishedAt": "2026-12-15T18:00:00Z",
+    "fetchedAt": "2026-12-21T11:09:01Z",
     "signals": {
       "hnPoints": null,
       "hnComments": null,
       "redditScore": null,
       "githubStars": null,
       "githubStarsDelta": null,
-      "crossSourceCount": 1
+      "crossSourceCount": 3
     },
     "scores": {
-      "importance": 5,
-      "trend": 1,
+      "importance": 6,
+      "trend": 2,
       "novelty": 6,
-      "credibility": 7
+      "credibility": 9
     },
-    "total": 4.6,
+    "total": 5.5,
     "category": "Tools & Releases",
     "tags": [
-      "agent-skills"
+      "ui-generation",
+      "creative-agents",
+      "google-flow"
     ],
-    "summary": "TechCrunch reports Gemini in Chrome can now apply saved AI skills automatically.",
-    "whyItMatters": "Saved skills reaching the browser hints at reusable design prompts going mainstream.",
+    "summary": "Google describes a more helpful creative agent inside its Flow tool, aimed at assisting with generative creative work.",
+    "whyItMatters": "Shows where agent-assisted creative tooling from a major vendor is heading.",
     "featuredSlot": "lead",
     "previouslyFeatured": false
   },
   "top": [
     {
-      "id": "dae8af6d855396c032214894da485b404d65cd67",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "canonicalUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "source": "Google DeepMind Blog",
+      "id": "74ce23f7c2b80e41ac5b4b3d71accd16f8e5ab80",
+      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+      "canonicalUrl": "https://figma.com/blog/9-figma-agent-updates",
+      "title": "9 updates that change how you work with the Figma agent",
+      "source": "Figma Blog",
       "sourceTier": 1,
-      "categoryHint": "News",
+      "categoryHint": "Tools & Releases",
       "author": null,
-      "publishedAt": "2026-12-08T14:20:38Z",
-      "fetchedAt": "2026-12-14T11:07:41Z",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "fetchedAt": "2026-12-21T11:09:02Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "scores": {
+        "importance": 7,
+        "trend": 0,
+        "novelty": 6,
+        "credibility": 9
+      },
+      "total": 5.3,
+      "category": "Tools & Releases",
+      "tags": [
+        "figma",
+        "agents",
+        "designer-workflow"
+      ],
+      "summary": "Figma lists nine updates to how its agent works in design files, with changes to everyday workflows.",
+      "whyItMatters": "Concrete changes to try in your Figma agent workflow.",
+      "featuredSlot": "top",
+      "previouslyFeatured": false
+    },
+    {
+      "id": "32f370564247c10e75295a57e7c51c77ba45baea",
+      "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+      "canonicalUrl": "https://figma.com/blog/figma-plugin-in-chatgpt",
+      "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+      "source": "Figma Blog",
+      "sourceTier": 1,
+      "categoryHint": "Tools & Releases",
+      "author": null,
+      "publishedAt": "2026-12-15T15:05:00Z",
+      "fetchedAt": "2026-12-21T11:09:02Z",
       "signals": {
         "hnPoints": null,
         "hnComments": null,
@@ -60,30 +99,32 @@
       "scores": {
         "importance": 6,
         "trend": 1,
-        "novelty": 4,
+        "novelty": 6,
         "credibility": 9
       },
-      "total": 4.7,
-      "category": "News",
+      "total": 5.2,
+      "category": "Tools & Releases",
       "tags": [
-        "image-generation"
+        "figma",
+        "chatgpt",
+        "agent-skills"
       ],
-      "summary": "Google DeepMind announces Nano Banana 3, an image model pitched on finer creative control over edits.",
-      "whyItMatters": "Finer edit control matters for retouching and asset iteration workflows.",
+      "summary": "Figma announces a plugin in ChatGPT for exploring, designing and building from within the chat interface.",
+      "whyItMatters": "You can start Figma design work from inside ChatGPT.",
       "featuredSlot": "top",
-      "previouslyFeatured": true
+      "previouslyFeatured": false
     },
     {
-      "id": "0e126e7586680d2087fc56f408a0d02bba70cce3",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "canonicalUrl": "https://wired.com/story/flora-ai-ivy-agent",
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "source": "WIRED: AI",
-      "sourceTier": 2,
-      "categoryHint": "News",
-      "author": "Reece Rogers",
-      "publishedAt": "2026-12-10T14:00:00Z",
-      "fetchedAt": "2026-12-14T11:07:41Z",
+      "id": "32d9f8c00dd6fb8cfdfe5dd548f3427cd6040fde",
+      "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+      "canonicalUrl": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+      "title": "Create native mobile apps with Lovable",
+      "source": "Lovable Blog",
+      "sourceTier": 1,
+      "categoryHint": "Tools & Releases",
+      "author": "Lovable",
+      "publishedAt": "2026-12-17T14:00:00Z",
+      "fetchedAt": "2026-12-21T11:09:02Z",
       "signals": {
         "hnPoints": null,
         "hnComments": null,
@@ -93,33 +134,34 @@
         "crossSourceCount": 1
       },
       "scores": {
-        "importance": 5,
+        "importance": 6,
         "trend": 0,
-        "novelty": 5,
-        "credibility": 7
+        "novelty": 6,
+        "credibility": 9
       },
-      "total": 4.1,
-      "category": "News",
+      "total": 5,
+      "category": "Tools & Releases",
       "tags": [
-        "agent-skills",
-        "design-tools"
+        "ui-generation",
+        "mobile",
+        "vibe-coding"
       ],
-      "summary": "WIRED reports on startups building harnesses that let AI agents operate creative apps.",
-      "whyItMatters": "Signals agents driving creative software, which changes how design tools get used.",
+      "summary": "Lovable adds the ability to create native mobile apps from prompts, extending its builder beyond the web.",
+      "whyItMatters": "Prompt-to-app tools now reach native mobile, so check what they ship.",
       "featuredSlot": "top",
       "previouslyFeatured": false
     },
     {
-      "id": "cb517d005a3843494079baa49b6d82d91621f321",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "canonicalUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "canonicalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
       "source": "OpenAI News",
       "sourceTier": 1,
       "categoryHint": "News",
       "author": null,
-      "publishedAt": "2026-12-09T16:00:00Z",
-      "fetchedAt": "2026-12-14T11:07:41Z",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "fetchedAt": "2026-12-21T11:09:01Z",
       "signals": {
         "hnPoints": null,
         "hnComments": null,
@@ -129,33 +171,34 @@
         "crossSourceCount": 1
       },
       "scores": {
-        "importance": 4,
+        "importance": 6,
         "trend": 1,
         "novelty": 5,
-        "credibility": 7
+        "credibility": 9
       },
-      "total": 4,
+      "total": 5,
       "category": "News",
       "tags": [
-        "designer-workflow",
-        "visual-design"
+        "generative-ui",
+        "chatgpt",
+        "design-engineering"
       ],
-      "summary": "OpenAI write-up on working with Mazda to rethink automotive design using its Astra tooling.",
-      "whyItMatters": "A look at AI in industrial and automotive visual design, beyond screens.",
+      "summary": "OpenAI's engineering write-up on how it built Intelligent UI in ChatGPT, covering the interface approach behind the feature.",
+      "whyItMatters": "A look at how a major team approaches generative interface patterns.",
       "featuredSlot": "top",
       "previouslyFeatured": false
     },
     {
-      "id": "03593e33dced8ddc7d83227f1a92ca7c2cfa16db",
-      "url": "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "canonicalUrl": "https://fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora?amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss&amp%3Butm_medium=feed&amp%3Butm_source=rss&partner=rss",
-      "title": "Canva is relaunching its AI ambitions with a new agent named Cora",
-      "source": "Fast Company: Design",
+      "id": "e92f8f9a327909ffdf8982a03f31175ae0eb6a43",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "canonicalUrl": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "source": "Smashing Magazine",
       "sourceTier": 2,
-      "categoryHint": "News",
-      "author": "Jesus Diaz",
-      "publishedAt": "2026-12-08T18:00:00Z",
-      "fetchedAt": "2026-12-14T11:07:42Z",
+      "categoryHint": "Tutorials",
+      "author": "Eleanor Hecks",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "fetchedAt": "2026-12-21T11:09:02Z",
       "signals": {
         "hnPoints": null,
         "hnComments": null,
@@ -167,52 +210,17 @@
       "scores": {
         "importance": 6,
         "trend": 0,
-        "novelty": 3,
-        "credibility": 6
-      },
-      "total": 3.8,
-      "category": "News",
-      "tags": [
-        "design-tools"
-      ],
-      "summary": "Fast Company covers Canva relaunching its AI efforts with an agent called Cora.",
-      "whyItMatters": "Canva users may soon get an agent for layouts and edits.",
-      "featuredSlot": "top",
-      "previouslyFeatured": true
-    },
-    {
-      "id": "8aa4f3ca0f7e99e3f99674431213e91e11333552",
-      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "canonicalUrl": "https://nngroup.com/articles/ai-ux-getting-started",
-      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-      "source": "Nielsen Norman Group",
-      "sourceTier": 1,
-      "categoryHint": "Research",
-      "author": "Tanner Kohler",
-      "publishedAt": "2026-12-11T18:00:00Z",
-      "fetchedAt": "2026-12-14T11:07:42Z",
-      "signals": {
-        "hnPoints": null,
-        "hnComments": null,
-        "redditScore": null,
-        "githubStars": null,
-        "githubStarsDelta": null,
-        "crossSourceCount": 1
-      },
-      "scores": {
-        "importance": 5,
-        "trend": 0,
-        "novelty": 3,
+        "novelty": 5,
         "credibility": 8
       },
-      "total": 3.7,
-      "category": "Research",
+      "total": 4.6,
+      "category": "Tutorials",
       "tags": [
-        "designer-workflow",
-        "ux-research"
+        "accessibility",
+        "vibe-coding"
       ],
-      "summary": "NN/g author lays out six core proficiencies UX practitioners need to work well with AI tools.",
-      "whyItMatters": "A ready checklist for what to learn before AI reshapes your UX role.",
+      "summary": "Smashing Magazine examines accessibility problems that arise when interfaces are vibe-coded.",
+      "whyItMatters": "Directly useful checks before shipping AI-built UI.",
       "featuredSlot": "top",
       "previouslyFeatured": false
     }
@@ -220,16 +228,30 @@
   "innovations": [],
   "trending": [
     {
-      "id": "c-e34feea8d4",
-      "label": "AI-ready design system documentation",
+      "id": "c-3862e82103",
+      "label": "GPT-6.3 Astra UX reactions",
       "itemIds": [
-        "c4452f119324a94d2637f7721dcff957518824fc",
-        "bb2be3c32438d90ebe1b9356a72fbbf017b118ed"
+        "f4190d08132d0be10b9bec971626bbcb4bec222c",
+        "962eae8ba8fe06874c6267b903a1f4d7844749d2"
       ],
-      "leadItemId": "bb2be3c32438d90ebe1b9356a72fbbf017b118ed",
+      "leadItemId": "962eae8ba8fe06874c6267b903a1f4d7844749d2",
       "sources": [
-        "Design Systems Collective",
-        "Smashing Magazine"
+        "Jakob Nielsen on UX",
+        "UX Planet"
+      ],
+      "trendDelta": 2
+    },
+    {
+      "id": "c-c0801056c5",
+      "label": "Google creative agent in Flow",
+      "itemIds": [
+        "116f61e384eaefda5fca656db66ea69593eace5c"
+      ],
+      "leadItemId": "116f61e384eaefda5fca656db66ea69593eace5c",
+      "sources": [
+        "Ars Technica: AI",
+        "Google AI (The Keyword)",
+        "Google Labs (The Keyword)"
       ],
       "trendDelta": null
     }
@@ -237,87 +259,89 @@
   "byCategory": {
     "News": [
       {
-        "id": "dae8af6d855396c032214894da485b404d65cd67",
-        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-        "canonicalUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-        "title": "Nano Banana 3 brings precise creative control to your images",
-        "source": "Google DeepMind Blog",
-        "sourceTier": 1,
-        "categoryHint": "News",
-        "author": null,
-        "publishedAt": "2026-12-08T14:20:38Z",
-        "fetchedAt": "2026-12-14T11:07:41Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 6,
-          "trend": 1,
-          "novelty": 4,
-          "credibility": 9
-        },
-        "total": 4.7,
-        "category": "News",
-        "tags": [
-          "image-generation"
-        ],
-        "summary": "Google DeepMind announces Nano Banana 3, an image model pitched on finer creative control over edits.",
-        "whyItMatters": "Finer edit control matters for retouching and asset iteration workflows.",
-        "featuredSlot": "top",
-        "previouslyFeatured": true
-      },
-      {
-        "id": "0e126e7586680d2087fc56f408a0d02bba70cce3",
-        "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-        "canonicalUrl": "https://wired.com/story/flora-ai-ivy-agent",
-        "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-        "source": "WIRED: AI",
-        "sourceTier": 2,
-        "categoryHint": "News",
-        "author": "Reece Rogers",
-        "publishedAt": "2026-12-10T14:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:41Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 5,
-          "trend": 0,
-          "novelty": 5,
-          "credibility": 7
-        },
-        "total": 4.1,
-        "category": "News",
-        "tags": [
-          "agent-skills",
-          "design-tools"
-        ],
-        "summary": "WIRED reports on startups building harnesses that let AI agents operate creative apps.",
-        "whyItMatters": "Signals agents driving creative software, which changes how design tools get used.",
-        "featuredSlot": "top",
-        "previouslyFeatured": false
-      },
-      {
-        "id": "cb517d005a3843494079baa49b6d82d91621f321",
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-        "canonicalUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "canonicalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+        "title": "How we built Intelligent UI in ChatGPT",
         "source": "OpenAI News",
         "sourceTier": 1,
         "categoryHint": "News",
         "author": null,
-        "publishedAt": "2026-12-09T16:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:41Z",
+        "publishedAt": "2026-12-18T08:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:01Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 6,
+          "trend": 1,
+          "novelty": 5,
+          "credibility": 9
+        },
+        "total": 5,
+        "category": "News",
+        "tags": [
+          "generative-ui",
+          "chatgpt",
+          "design-engineering"
+        ],
+        "summary": "OpenAI's engineering write-up on how it built Intelligent UI in ChatGPT, covering the interface approach behind the feature.",
+        "whyItMatters": "A look at how a major team approaches generative interface patterns.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "f6ffaf2c18aac582c4f764b855bb5c5fecd4dad0",
+        "url": "https://www.fastcompany.com/91659186/ai-labor-information-act?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+        "canonicalUrl": "https://fastcompany.com/91659186/ai-labor-information-act?amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss&amp%3Butm_medium=feed&amp%3Butm_source=rss&partner=rss",
+        "title": "How many jobs are creatives losing to AI? This group wants to find out",
+        "source": "Fast Company: Design",
+        "sourceTier": 2,
+        "categoryHint": "News",
+        "author": "Hunter Schwarz",
+        "publishedAt": "2026-12-17T19:41:30Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 0,
+          "novelty": 5,
+          "credibility": 6
+        },
+        "total": 3.9,
+        "category": "News",
+        "tags": [
+          "designer-workflow",
+          "jobs"
+        ],
+        "summary": "Fast Company reports on a group trying to measure how many creative jobs are being lost to AI.",
+        "whyItMatters": "Data on role change may inform your own planning.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "7d8c20f127f82224c4b032ef712e96c44c10499b",
+        "url": "https://www.fastcompany.com/91659213/adobe-easier-to-opt-out-of-ai?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+        "canonicalUrl": "https://fastcompany.com/91659213/adobe-easier-to-opt-out-of-ai?amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss&amp%3Butm_medium=feed&amp%3Butm_source=rss&partner=rss",
+        "title": "Adobe just made it easier to opt out of AI",
+        "source": "Fast Company: Design",
+        "sourceTier": 2,
+        "categoryHint": "News",
+        "author": "Hunter Schwarz",
+        "publishedAt": "2026-12-16T20:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -328,32 +352,283 @@
         },
         "scores": {
           "importance": 4,
-          "trend": 1,
-          "novelty": 5,
-          "credibility": 7
+          "trend": 0,
+          "novelty": 4,
+          "credibility": 6
         },
-        "total": 4,
+        "total": 3.3,
         "category": "News",
         "tags": [
-          "designer-workflow",
-          "visual-design"
+          "adobe",
+          "ai-controls"
         ],
-        "summary": "OpenAI write-up on working with Mazda to rethink automotive design using its Astra tooling.",
-        "whyItMatters": "A look at AI in industrial and automotive visual design, beyond screens.",
-        "featuredSlot": "top",
+        "summary": "Fast Company reports that Adobe made opting out of AI features easier.",
+        "whyItMatters": "Know where your Adobe AI settings now live.",
+        "featuredSlot": null,
         "previouslyFeatured": false
       },
       {
-        "id": "03593e33dced8ddc7d83227f1a92ca7c2cfa16db",
-        "url": "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-        "canonicalUrl": "https://fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora?amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss&amp%3Butm_medium=feed&amp%3Butm_source=rss&partner=rss",
-        "title": "Canva is relaunching its AI ambitions with a new agent named Cora",
-        "source": "Fast Company: Design",
+        "id": "55976973258c69af06254c25b8ac0ab3a2f60bab",
+        "url": "https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives",
+        "canonicalUrl": "https://creativebloq.com/features/what-agentic-ai-actually-means-for-creatives",
+        "title": "What agentic AI actually means for creatives",
+        "source": "Creative Bloq",
         "sourceTier": 2,
         "categoryHint": "News",
-        "author": "Jesus Diaz",
-        "publishedAt": "2026-12-08T18:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "author": "Joe Foley",
+        "publishedAt": "2026-12-18T09:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 6
+        },
+        "total": 3.1,
+        "category": "News",
+        "tags": [
+          "agentic-ai",
+          "designer-workflow"
+        ],
+        "summary": "Creative Bloq explains what agentic AI means for creative professionals and their tools.",
+        "whyItMatters": "Plain-language framing of agents for creative roles.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "c4b0537d737b2e359022b84d0dfffe8ba8373866",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "canonicalUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+        "title": "What artists taught us about creative tools in 2026",
+        "source": "Google AI (The Keyword)",
+        "sourceTier": 1,
+        "categoryHint": "News",
+        "author": "Mira Lane, Amit Sood",
+        "publishedAt": "2026-12-17T14:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:01Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 8
+        },
+        "total": 3,
+        "category": "News",
+        "tags": [
+          "creative-tools",
+          "designer-workflow"
+        ],
+        "summary": "Google shares what artists taught its teams about creative tools this year, drawing on feedback from working creators.",
+        "whyItMatters": "Shows what practitioners ask of creative AI tools.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "92634cf9d3976df15a197940cc9516dce0cdaee3",
+        "url": "https://sidebar.io/out/50252?ref=rss",
+        "canonicalUrl": "https://sidebar.io/out/50252",
+        "title": "Evidence from scaling agents at Anthropic",
+        "source": "Sidebar",
+        "sourceTier": 3,
+        "categoryHint": "News",
+        "author": null,
+        "publishedAt": "2026-12-17T08:23:52Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 4
+        },
+        "total": 2.4,
+        "category": "News",
+        "tags": [
+          "agents"
+        ],
+        "summary": "A Sidebar-linked item on evidence from scaling agents at Anthropic.",
+        "whyItMatters": "Context on running agents at scale.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "14ba1ae9c0d59f1caa791b1d191bdc203f756a9b",
+        "url": "https://sidebar.io/out/50255?ref=rss",
+        "canonicalUrl": "https://sidebar.io/out/50255",
+        "title": "Does accessibility reduce the cost of AI?",
+        "source": "Sidebar",
+        "sourceTier": 3,
+        "categoryHint": "News",
+        "author": null,
+        "publishedAt": "2026-12-18T08:30:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 4
+        },
+        "total": 2.4,
+        "category": "News",
+        "tags": [
+          "accessibility",
+          "ai-ux"
+        ],
+        "summary": "A link in Sidebar asking whether accessibility reduces the cost of AI.",
+        "whyItMatters": "Adds an accessibility angle to AI discussion.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "049a27f0fc8e05fe7497da8877c45c66fb986f85",
+        "url": "https://sidebar.io/out/50254?ref=rss",
+        "canonicalUrl": "https://sidebar.io/out/50254",
+        "title": "You can have power over AI’s presence in your life",
+        "source": "Sidebar",
+        "sourceTier": 3,
+        "categoryHint": "News",
+        "author": null,
+        "publishedAt": "2026-12-17T08:26:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 2,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 3
+        },
+        "total": 1.9,
+        "category": "News",
+        "tags": [
+          "ai-ethics"
+        ],
+        "summary": "A Sidebar link on keeping control over how much AI is in your life.",
+        "whyItMatters": "Adjacent reading on personal AI boundaries.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "0dd7ea6b5c3f093a60598713333e5b12f59f1bdd",
+        "url": "https://sidebar.io/out/50250?ref=rss",
+        "canonicalUrl": "https://sidebar.io/out/50250",
+        "title": "AI won’t tell you what you need to hear",
+        "source": "Sidebar",
+        "sourceTier": 3,
+        "categoryHint": "News",
+        "author": null,
+        "publishedAt": "2026-12-17T08:22:43Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 2,
+          "trend": 0,
+          "novelty": 2,
+          "credibility": 3
+        },
+        "total": 1.7,
+        "category": "News",
+        "tags": [
+          "ai-ux"
+        ],
+        "summary": "A Sidebar link on AI that does not tell users what they need to hear.",
+        "whyItMatters": "Relevant to tone and honesty in AI interfaces.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "555ad0e9ee9591bda580f238cfeac805bc217cc7",
+        "url": "https://sidebar.io/out/50262?ref=rss",
+        "canonicalUrl": "https://sidebar.io/out/50262",
+        "title": "Good Rag",
+        "source": "Sidebar",
+        "sourceTier": 3,
+        "categoryHint": "News",
+        "author": null,
+        "publishedAt": "2026-12-21T05:01:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 2,
+          "trend": 0,
+          "novelty": 2,
+          "credibility": 3
+        },
+        "total": 1.7,
+        "category": "News",
+        "tags": [
+          "designer-workflow"
+        ],
+        "summary": "A link shared via Sidebar under the title Good Rag, with little in the metadata to say more.",
+        "whyItMatters": "Low-signal link; check the source before relying on it.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      }
+    ],
+    "Research": [],
+    "Tutorials": [
+      {
+        "id": "e92f8f9a327909ffdf8982a03f31175ae0eb6a43",
+        "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+        "canonicalUrl": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+        "title": "The Accessibility Debt Of Vibe Coding",
+        "source": "Smashing Magazine",
+        "sourceTier": 2,
+        "categoryHint": "Tutorials",
+        "author": "Eleanor Hecks",
+        "publishedAt": "2026-12-17T08:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -365,30 +640,31 @@
         "scores": {
           "importance": 6,
           "trend": 0,
-          "novelty": 3,
-          "credibility": 6
+          "novelty": 5,
+          "credibility": 8
         },
-        "total": 3.8,
-        "category": "News",
+        "total": 4.6,
+        "category": "Tutorials",
         "tags": [
-          "design-tools"
+          "accessibility",
+          "vibe-coding"
         ],
-        "summary": "Fast Company covers Canva relaunching its AI efforts with an agent called Cora.",
-        "whyItMatters": "Canva users may soon get an agent for layouts and edits.",
+        "summary": "Smashing Magazine examines accessibility problems that arise when interfaces are vibe-coded.",
+        "whyItMatters": "Directly useful checks before shipping AI-built UI.",
         "featuredSlot": "top",
-        "previouslyFeatured": true
+        "previouslyFeatured": false
       },
       {
-        "id": "1864a9a27b114259277b5613a3f50661362a1f95",
-        "url": "https://www.fastcompany.com/91649846/what-if-your-photoshop-ai-agent-ends-civilization-as-we-know-it?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-        "canonicalUrl": "https://fastcompany.com/91649846/what-if-your-photoshop-ai-agent-ends-civilization-as-we-know-it?amp%3Butm_campaign=rss+fastcompany&amp%3Butm_content=rss&amp%3Butm_medium=feed&amp%3Butm_source=rss&partner=rss",
-        "title": "What if your Photoshop AI agent ends civilization as we know it?",
-        "source": "Fast Company: Design",
-        "sourceTier": 2,
-        "categoryHint": "News",
-        "author": "Jesus Diaz",
-        "publishedAt": "2026-12-09T11:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "id": "9ef5eb5748b94f80a35dd7d65abfafcff51ac83e",
+        "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+        "canonicalUrl": "https://figma.com/blog/workflow-lab-mcp",
+        "title": "Workflow lab: From existing code to editable designs with MCP",
+        "source": "Figma Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": null,
+        "publishedAt": "2026-12-14T20:21:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -400,31 +676,32 @@
         "scores": {
           "importance": 5,
           "trend": 0,
-          "novelty": 4,
-          "credibility": 6
+          "novelty": 5,
+          "credibility": 8
         },
-        "total": 3.7,
-        "category": "News",
+        "total": 4.2,
+        "category": "Tutorials",
         "tags": [
-          "design-tools",
-          "agent-skills"
+          "figma",
+          "mcp",
+          "code-to-design"
         ],
-        "summary": "Fast Company piece on the risks and promise of an AI agent running inside Photoshop.",
-        "whyItMatters": "Shows agentic features arriving in core Adobe tools.",
+        "summary": "A Figma workflow lab on turning existing code into editable designs using MCP.",
+        "whyItMatters": "A repeatable way to pull shipped UI back into design files.",
         "featuredSlot": null,
         "previouslyFeatured": false
       },
       {
-        "id": "86761cf8babbdff411f9784659ffdce7bdd51587",
-        "url": "https://latent.space/p/lovable/",
-        "canonicalUrl": "https://latent.space/p/lovable",
-        "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-        "source": "Latent Space",
-        "sourceTier": 2,
-        "categoryHint": "News",
-        "author": "Latent.Space",
-        "publishedAt": "2026-12-10T21:51:50Z",
-        "fetchedAt": "2026-12-14T11:07:41Z",
+        "id": "c6d72b2c0ec0b0fa73239d27539b1f0c8f0f21fc",
+        "url": "https://www.builder.io/blog/coding-agent-cant-see-your-app",
+        "canonicalUrl": "https://builder.io/blog/coding-agent-cant-see-your-app",
+        "title": "Your coding agent can't see what your app is doing",
+        "source": "Builder.io Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tutorials",
+        "author": null,
+        "publishedAt": "2026-12-15T19:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:03Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -436,316 +713,32 @@
         "scores": {
           "importance": 4,
           "trend": 0,
-          "novelty": 3,
-          "credibility": 6
-        },
-        "total": 3.1,
-        "category": "News",
-        "tags": [
-          "ui-generation"
-        ],
-        "summary": "Podcast special on how Lovable engineers its vibe-coding product.",
-        "whyItMatters": "Context on how a leading prompt-to-app tool is built and evolving.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "3e7c5611a3724cb1bb5f1c1e5cf10ea43e0524ff",
-        "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
-        "canonicalUrl": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
-        "title": "The human-centered approach designers bring to AI evals",
-        "source": "Sidebar",
-        "sourceTier": 3,
-        "categoryHint": "News",
-        "author": null,
-        "publishedAt": "2026-12-11T09:47:11Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 0,
-          "novelty": 4,
-          "credibility": 5
-        },
-        "total": 2.8,
-        "category": "News",
-        "tags": [
-          "ux-research",
-          "designer-workflow"
-        ],
-        "summary": "Sidebar link on the human-centered approach designers can bring to AI evaluations.",
-        "whyItMatters": "Shows a role for designers in judging AI quality.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "7ae02e4e640e5d4eed37d0e647111bd14948ede9",
-        "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-        "canonicalUrl": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-        "title": "How I use AI as a solo designer",
-        "source": "Sidebar",
-        "sourceTier": 3,
-        "categoryHint": "News",
-        "author": null,
-        "publishedAt": "2026-12-09T05:05:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 0,
-          "novelty": 3,
-          "credibility": 4
-        },
-        "total": 2.4,
-        "category": "News",
-        "tags": [
-          "designer-workflow"
-        ],
-        "summary": "Sidebar link on how a solo designer uses AI.",
-        "whyItMatters": "Ideas for small-team or freelance AI use.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "4918f150cb1f82a68634777f7b34704838d99339",
-        "url": "https://tldr.tech/ai/2026-12-10",
-        "canonicalUrl": "https://tldr.tech/ai/2026-12-10",
-        "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
-        "source": "TLDR AI",
-        "sourceTier": 2,
-        "categoryHint": "News",
-        "author": "TLDR",
-        "publishedAt": "2026-12-10T00:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 1,
-          "novelty": 2,
-          "credibility": 4
-        },
-        "total": 2.4,
-        "category": "News",
-        "tags": [
-          "image-generation"
-        ],
-        "summary": "TLDR newsletter issue touching Claude Explore, Midjourney v9 and Gemini agents.",
-        "whyItMatters": "Quick scan of the week's tool launches.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "f1112cff872612127c74acf99ea1954c52a01c1d",
-        "url": "https://vanjek.co/bits/design-process",
-        "canonicalUrl": "https://vanjek.co/bits/design-process",
-        "title": "AI design process",
-        "source": "Sidebar",
-        "sourceTier": 3,
-        "categoryHint": "News",
-        "author": null,
-        "publishedAt": "2026-12-14T09:03:13Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 2,
-          "trend": 0,
-          "novelty": 2,
-          "credibility": 4
-        },
-        "total": 1.8,
-        "category": "News",
-        "tags": [
-          "designer-workflow"
-        ],
-        "summary": "Sidebar link on one designer's AI design process.",
-        "whyItMatters": "Peek at another designer's workflow for ideas.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      }
-    ],
-    "Research": [
-      {
-        "id": "8aa4f3ca0f7e99e3f99674431213e91e11333552",
-        "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-        "canonicalUrl": "https://nngroup.com/articles/ai-ux-getting-started",
-        "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-        "source": "Nielsen Norman Group",
-        "sourceTier": 1,
-        "categoryHint": "Research",
-        "author": "Tanner Kohler",
-        "publishedAt": "2026-12-11T18:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 5,
-          "trend": 0,
-          "novelty": 3,
+          "novelty": 5,
           "credibility": 8
         },
-        "total": 3.7,
-        "category": "Research",
+        "total": 3.9,
+        "category": "Tutorials",
         "tags": [
-          "designer-workflow",
-          "ux-research"
+          "design-engineering",
+          "agent-tooling",
+          "front-end"
         ],
-        "summary": "NN/g author lays out six core proficiencies UX practitioners need to work well with AI tools.",
-        "whyItMatters": "A ready checklist for what to learn before AI reshapes your UX role.",
-        "featuredSlot": "top",
-        "previouslyFeatured": false
-      },
-      {
-        "id": "d7b04ca90d3cf547f0e07560942da79b39794f00",
-        "url": "https://tldr.takara.ai/p/2612.14628",
-        "canonicalUrl": "https://tldr.takara.ai/p/2612.14628",
-        "title": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
-        "source": "Hugging Face Daily Papers",
-        "sourceTier": 1,
-        "categoryHint": "Research",
-        "author": null,
-        "publishedAt": "2026-12-09T09:20:47Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 0,
-          "novelty": 5,
-          "credibility": 5
-        },
-        "total": 3.1,
-        "category": "Research",
-        "tags": [
-          "agent-skills"
-        ],
-        "summary": "Paper proposing a way to model which rules govern which actions in agent skills, so skill behavior can be specified.",
-        "whyItMatters": "Early thinking on making skill files more predictable to write and test.",
+        "summary": "Builder.io argues coding agents lack visibility into what a running app does, and sketches ways to close that gap.",
+        "whyItMatters": "Helps when pairing agents with front-end work you review.",
         "featuredSlot": null,
         "previouslyFeatured": false
       },
       {
-        "id": "0122aef8cd0a100f4ca14c690e88c8bf77e64404",
-        "url": "https://arxiv.org/abs/2612.18323",
-        "canonicalUrl": "https://arxiv.org/abs/2612.18323",
-        "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
-        "source": "arXiv cs.AI",
-        "sourceTier": 1,
-        "categoryHint": "Research",
-        "author": "Teng Wang, Qiqiang Lin, Hongjiang Chen, Jinxiang Xia, Jiamu Zhou, Xiaoyun Mo, Junjie Wu, Jiaye Wang, et al.",
-        "publishedAt": "2026-12-14T05:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:41Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 2,
-          "trend": 1,
-          "novelty": 4,
-          "credibility": 5
-        },
-        "total": 2.7,
-        "category": "Research",
-        "tags": [
-          "gui-agents"
-        ],
-        "summary": "Technical report on a mobile GUI agent designed to operate on real phones, pairing the model with a custom harness.",
-        "whyItMatters": "Shows where phone-operating agents are heading; little to apply yet.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "371e72907ff4571b1ab594b67fd5ff9ce273f29c",
-        "url": "https://arxiv.org/abs/2612.17984",
-        "canonicalUrl": "https://arxiv.org/abs/2612.17984",
-        "title": "PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding",
-        "source": "arXiv cs.AI",
-        "sourceTier": 1,
-        "categoryHint": "Research",
-        "author": "Yi Zou, Shun Zou, Jinming Yao, Zhengyang Zhou, Xu Wang",
-        "publishedAt": "2026-12-14T05:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:41Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 2,
-          "trend": 1,
-          "novelty": 3,
-          "credibility": 5
-        },
-        "total": 2.5,
-        "category": "Research",
-        "tags": [
-          "gui-agents"
-        ],
-        "summary": "Preprint on a training-free way for agents to decide where to click on a screen, using evidence checks.",
-        "whyItMatters": "Background on how agents read your UI, which affects target sizing and labels.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      }
-    ],
-    "Tutorials": [
-      {
-        "id": "a9c5f1fe707465c6bacb7bb04b49c31c694a2ec0",
-        "url": "https://uxplanet.org/claude-explore-the-beginning-of-anthropics-app-store-72048f2b2628?source=rss----819cc2aaeee0---4",
-        "canonicalUrl": "https://uxplanet.org/claude-explore-the-beginning-of-anthropics-app-store-72048f2b2628?source=rss----819cc2aaeee0---4",
-        "title": "Claude Explore: The Beginning of Anthropic’s App Store",
+        "id": "eec79bca4450dbd550d13fc2d3d4f6d8ae6925ee",
+        "url": "https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4",
+        "canonicalUrl": "https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4",
+        "title": "How to Avoid the Vibe-Coded Design Look When Building with Claude",
         "source": "UX Planet",
         "sourceTier": 3,
         "categoryHint": "Tutorials",
         "author": "Nick Babich",
-        "publishedAt": "2026-12-11T14:30:36Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "publishedAt": "2026-12-17T13:08:49Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -755,32 +748,178 @@
           "crossSourceCount": 1
         },
         "scores": {
-          "importance": 4,
-          "trend": 1,
-          "novelty": 5,
-          "credibility": 5
+          "importance": 5,
+          "trend": 0,
+          "novelty": 4,
+          "credibility": 4
         },
-        "total": 3.7,
+        "total": 3.4,
         "category": "Tutorials",
         "tags": [
-          "agent-skills"
+          "agent-skills",
+          "ui-generation",
+          "claude"
         ],
-        "summary": "UX Planet walkthrough of Claude Explore, described as the start of an Anthropic app store.",
-        "whyItMatters": "Early look at a marketplace where design skills may be shared.",
+        "summary": "A tutorial on avoiding the vibe-coded look when building interfaces with Claude.",
+        "whyItMatters": "Practical steps to raise generated UI quality.",
         "featuredSlot": null,
         "previouslyFeatured": false
       },
       {
-        "id": "bb2be3c32438d90ebe1b9356a72fbbf017b118ed",
-        "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-        "canonicalUrl": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
-        "title": "How To Make Your Design System Documentation AI-Ready",
-        "source": "Smashing Magazine",
+        "id": "74f8784d8a691730cd34cecb786a4f21a2ac16f4",
+        "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+        "canonicalUrl": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+        "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+        "source": "ByteByteGo",
         "sourceTier": 2,
         "categoryHint": "Tutorials",
-        "author": "Luke Murphy",
-        "publishedAt": "2026-12-08T10:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "author": "ByteByteGo",
+        "publishedAt": "2026-12-16T16:30:39Z",
+        "fetchedAt": "2026-12-21T11:09:01Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 4,
+          "credibility": 6
+        },
+        "total": 3,
+        "category": "Tutorials",
+        "tags": [
+          "agent-skills",
+          "evaluation"
+        ],
+        "summary": "ByteByteGo describes how Uber evaluates a very large monthly volume of agentic skill calls.",
+        "whyItMatters": "Shows how skill quality gets measured at scale.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "af5cf9c1e4c15b7ce579fa7f2bd1d22492a4e63d",
+        "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+        "canonicalUrl": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part",
+        "title": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+        "source": "Towards Data Science",
+        "sourceTier": 2,
+        "categoryHint": "Tutorials",
+        "author": "Yu Dong",
+        "publishedAt": "2026-12-15T12:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 1,
+          "novelty": 3,
+          "credibility": 5
+        },
+        "total": 2.8,
+        "category": "Tutorials",
+        "tags": [
+          "workflow",
+          "llm-pipelines"
+        ],
+        "summary": "A practitioner reflects on building many LLM pipelines and finding design the hard part.",
+        "whyItMatters": "Reminder that design work remains central in AI pipelines.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "24fa774343fed09ca5e97161a236161405a197a2",
+        "url": "https://uxplanet.org/claude-projects-2-0-0c174d5445c5?source=rss----819cc2aaeee0---4",
+        "canonicalUrl": "https://uxplanet.org/claude-projects-2-0-0c174d5445c5?source=rss----819cc2aaeee0---4",
+        "title": "Claude Projects 2.0",
+        "source": "UX Planet",
+        "sourceTier": 3,
+        "categoryHint": "Tutorials",
+        "author": "Nick Babich",
+        "publishedAt": "2026-12-14T14:46:13Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 1,
+          "novelty": 3,
+          "credibility": 3
+        },
+        "total": 2.5,
+        "category": "Tutorials",
+        "tags": [
+          "claude",
+          "projects"
+        ],
+        "summary": "A UX Planet piece on Claude Projects 2.0.",
+        "whyItMatters": "Overview of project features you might use.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "234da2f9bb9ab94a4c0f99c4e9c700a1bfc0fa7f",
+        "url": "https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4",
+        "canonicalUrl": "https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4",
+        "title": "How to Make Claude Code 10x Better",
+        "source": "UX Planet",
+        "sourceTier": 3,
+        "categoryHint": "Tutorials",
+        "author": "Nick Babich",
+        "publishedAt": "2026-12-16T12:21:58Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 1,
+          "novelty": 3,
+          "credibility": 3
+        },
+        "total": 2.5,
+        "category": "Tutorials",
+        "tags": [
+          "claude",
+          "agent-tooling"
+        ],
+        "summary": "A UX Planet tutorial on getting more out of Claude Code.",
+        "whyItMatters": "Tips if you design in code with agents.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "962eae8ba8fe06874c6267b903a1f4d7844749d2",
+        "url": "https://uxplanet.org/i-tested-gpt-6-3-astra-95e4cfbe9d40?source=rss----819cc2aaeee0---4",
+        "canonicalUrl": "https://uxplanet.org/i-tested-gpt-6-3-astra-95e4cfbe9d40?source=rss----819cc2aaeee0---4",
+        "title": "I Tested GPT-6.3 Astra",
+        "source": "UX Planet",
+        "sourceTier": 3,
+        "categoryHint": "Tutorials",
+        "author": "Nick Babich",
+        "publishedAt": "2026-12-14T12:11:48Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -790,172 +929,33 @@
           "crossSourceCount": 2
         },
         "scores": {
-          "importance": 4,
-          "trend": 1,
-          "novelty": 2,
-          "credibility": 7
-        },
-        "total": 3.2,
-        "category": "Tutorials",
-        "tags": [
-          "design-systems"
-        ],
-        "summary": "Smashing guide to writing design system documentation that AI tools can consume.",
-        "whyItMatters": "Concrete documentation habits that make AI-generated UI follow your system.",
-        "featuredSlot": "trending",
-        "previouslyFeatured": true
-      },
-      {
-        "id": "6a380ff55e989b0d3dfc7baaaf0cefeb8d91b0cb",
-        "url": "https://www.builder.io/blog/nano-banana-3-vs-gpt-image-2-6",
-        "canonicalUrl": "https://builder.io/blog/nano-banana-3-vs-gpt-image-2-6",
-        "title": "Nano Banana 3 vs GPT Image 2.6: I Tested Both on 10 Everyday Tasks",
-        "source": "Builder.io Blog",
-        "sourceTier": 1,
-        "categoryHint": "Tutorials",
-        "author": null,
-        "publishedAt": "2026-12-10T11:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 4,
-          "trend": 1,
-          "novelty": 3,
-          "credibility": 5
-        },
-        "total": 3.2,
-        "category": "Tutorials",
-        "tags": [
-          "image-generation"
-        ],
-        "summary": "Hands-on comparison of two image models across ten everyday tasks, written from a design-tooling perspective.",
-        "whyItMatters": "Helps pick an image model for mockups and assets without trial and error.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "ea9ecbf163feed737c6e62acebb07bb4432f431b",
-        "url": "https://uxplanet.org/claude-2-0-5-new-features-you-should-try-a11263ad7453?source=rss----819cc2aaeee0---4",
-        "canonicalUrl": "https://uxplanet.org/claude-2-0-5-new-features-you-should-try-a11263ad7453?source=rss----819cc2aaeee0---4",
-        "title": "Claude 2.0: 5 New Features You Should Try",
-        "source": "UX Planet",
-        "sourceTier": 3,
-        "categoryHint": "Tutorials",
-        "author": "Nick Babich",
-        "publishedAt": "2026-12-11T12:33:37Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 1,
-          "novelty": 3,
-          "credibility": 5
-        },
-        "total": 2.8,
-        "category": "Tutorials",
-        "tags": [
-          "designer-workflow"
-        ],
-        "summary": "UX Planet roundup of new Claude features worth trying.",
-        "whyItMatters": "Helps designers decide which new Claude features to adopt.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "931b86c8409e43705cda0e913498c838dba415c6",
-        "url": "https://www.builder.io/blog/cursor-updates",
-        "canonicalUrl": "https://builder.io/blog/cursor-updates",
-        "title": "Every Grok Build (Cursor) Update From November 2026, Explained",
-        "source": "Builder.io Blog",
-        "sourceTier": 1,
-        "categoryHint": "Tutorials",
-        "author": null,
-        "publishedAt": "2026-12-07T19:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 1,
-          "novelty": 2,
-          "credibility": 5
-        },
-        "total": 2.6,
-        "category": "Tutorials",
-        "tags": [
-          "ui-generation"
-        ],
-        "summary": "Builder.io recap of the month of product updates to the Cursor-based tool it calls Grok Build.",
-        "whyItMatters": "Quick way to catch up on code-generation features that touch front-end work.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "5caf3a258445299f3b3610122c8c333b5e2cd919",
-        "url": "https://uxplanet.org/claude-prompting-2-0-8-new-rules-for-better-results-b74ca67e8170?source=rss----819cc2aaeee0---4",
-        "canonicalUrl": "https://uxplanet.org/claude-prompting-2-0-8-new-rules-for-better-results-b74ca67e8170?source=rss----819cc2aaeee0---4",
-        "title": "Claude Prompting 2.0: 8 New Rules for Better Results",
-        "source": "UX Planet",
-        "sourceTier": 3,
-        "categoryHint": "Tutorials",
-        "author": "Nick Babich",
-        "publishedAt": "2026-12-10T12:42:32Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
           "importance": 2,
-          "trend": 1,
+          "trend": 2,
           "novelty": 2,
-          "credibility": 5
+          "credibility": 3
         },
         "total": 2.2,
         "category": "Tutorials",
         "tags": [
-          "designer-workflow"
+          "ux-research",
+          "model-review"
         ],
-        "summary": "UX Planet guide with eight prompting rules for Claude.",
-        "whyItMatters": "Basic prompting tips; useful if you are new to Claude.",
-        "featuredSlot": null,
+        "summary": "A UX Planet writer reports on testing GPT-6.3 Astra, from a designer's point of view.",
+        "whyItMatters": "Community take on a model release; verify before relying on it.",
+        "featuredSlot": "trending",
         "previouslyFeatured": false
       },
       {
-        "id": "9633a092dfd9fcef85aa927ab928d289ccf17947",
-        "url": "https://uxplanet.org/claude-codes-biggest-bottleneck-and-how-to-fix-it-52ccd891004e?source=rss----819cc2aaeee0---4",
-        "canonicalUrl": "https://uxplanet.org/claude-codes-biggest-bottleneck-and-how-to-fix-it-52ccd891004e?source=rss----819cc2aaeee0---4",
-        "title": "Claude Code’s Biggest Bottleneck (And How to Fix It)",
+        "id": "921d3c7ebdfaaccd24783480f2640c3b24875711",
+        "url": "https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4",
+        "canonicalUrl": "https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4",
+        "title": "OpenAI Skydive: The Good, the Bad, and the Ugly",
         "source": "UX Planet",
         "sourceTier": 3,
         "categoryHint": "Tutorials",
         "author": "Nick Babich",
-        "publishedAt": "2026-12-08T13:43:44Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "publishedAt": "2026-12-18T13:29:24Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -968,31 +968,179 @@
           "importance": 2,
           "trend": 0,
           "novelty": 2,
-          "credibility": 5
+          "credibility": 3
         },
-        "total": 2,
+        "total": 1.7,
         "category": "Tutorials",
         "tags": [
-          "designer-workflow"
+          "model-review"
         ],
-        "summary": "UX Planet piece on the biggest bottleneck in Claude Code and how to fix it.",
-        "whyItMatters": "Relevant if you code prototypes with Claude Code.",
+        "summary": "A UX Planet author reviews a product called OpenAI Skydive.",
+        "whyItMatters": "Community opinion; check against official sources.",
         "featuredSlot": null,
         "previouslyFeatured": false
       }
     ],
     "Tools & Releases": [
       {
-        "id": "462c3e4ce92da2abeb0eb0f7b2d2720ef26f84b0",
-        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-        "canonicalUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-        "title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "source": "TechCrunch: AI",
-        "sourceTier": 2,
-        "categoryHint": "Business",
-        "author": "Aisha Malik",
-        "publishedAt": "2026-12-10T18:49:39Z",
-        "fetchedAt": "2026-12-14T11:07:41Z",
+        "id": "116f61e384eaefda5fca656db66ea69593eace5c",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+        "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+        "title": "A more helpful creative agent in Google Flow",
+        "source": "Google AI (The Keyword)",
+        "sourceTier": 1,
+        "categoryHint": "News",
+        "author": "Anika Ahluwalia",
+        "publishedAt": "2026-12-15T18:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:01Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 3
+        },
+        "scores": {
+          "importance": 6,
+          "trend": 2,
+          "novelty": 6,
+          "credibility": 9
+        },
+        "total": 5.5,
+        "category": "Tools & Releases",
+        "tags": [
+          "ui-generation",
+          "creative-agents",
+          "google-flow"
+        ],
+        "summary": "Google describes a more helpful creative agent inside its Flow tool, aimed at assisting with generative creative work.",
+        "whyItMatters": "Shows where agent-assisted creative tooling from a major vendor is heading.",
+        "featuredSlot": "lead",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "74ce23f7c2b80e41ac5b4b3d71accd16f8e5ab80",
+        "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+        "canonicalUrl": "https://figma.com/blog/9-figma-agent-updates",
+        "title": "9 updates that change how you work with the Figma agent",
+        "source": "Figma Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": null,
+        "publishedAt": "2026-12-15T18:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 7,
+          "trend": 0,
+          "novelty": 6,
+          "credibility": 9
+        },
+        "total": 5.3,
+        "category": "Tools & Releases",
+        "tags": [
+          "figma",
+          "agents",
+          "designer-workflow"
+        ],
+        "summary": "Figma lists nine updates to how its agent works in design files, with changes to everyday workflows.",
+        "whyItMatters": "Concrete changes to try in your Figma agent workflow.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "32f370564247c10e75295a57e7c51c77ba45baea",
+        "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+        "canonicalUrl": "https://figma.com/blog/figma-plugin-in-chatgpt",
+        "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+        "source": "Figma Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": null,
+        "publishedAt": "2026-12-15T15:05:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 6,
+          "trend": 1,
+          "novelty": 6,
+          "credibility": 9
+        },
+        "total": 5.2,
+        "category": "Tools & Releases",
+        "tags": [
+          "figma",
+          "chatgpt",
+          "agent-skills"
+        ],
+        "summary": "Figma announces a plugin in ChatGPT for exploring, designing and building from within the chat interface.",
+        "whyItMatters": "You can start Figma design work from inside ChatGPT.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "32d9f8c00dd6fb8cfdfe5dd548f3427cd6040fde",
+        "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+        "canonicalUrl": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+        "title": "Create native mobile apps with Lovable",
+        "source": "Lovable Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": "Lovable",
+        "publishedAt": "2026-12-17T14:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 6,
+          "trend": 0,
+          "novelty": 6,
+          "credibility": 9
+        },
+        "total": 5,
+        "category": "Tools & Releases",
+        "tags": [
+          "ui-generation",
+          "mobile",
+          "vibe-coding"
+        ],
+        "summary": "Lovable adds the ability to create native mobile apps from prompts, extending its builder beyond the web.",
+        "whyItMatters": "Prompt-to-app tools now reach native mobile, so check what they ship.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "2dd513d7a33cc3c3deac1ca47b052a19be7333c5",
+        "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+        "canonicalUrl": "https://figma.com/blog/how-we-brought-code-to-the-figma-platform",
+        "title": "How we brought code to the Figma platform",
+        "source": "Figma Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": null,
+        "publishedAt": "2026-12-15T16:02:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -1003,66 +1151,33 @@
         },
         "scores": {
           "importance": 5,
-          "trend": 1,
-          "novelty": 6,
-          "credibility": 7
-        },
-        "total": 4.6,
-        "category": "Tools & Releases",
-        "tags": [
-          "agent-skills"
-        ],
-        "summary": "TechCrunch reports Gemini in Chrome can now apply saved AI skills automatically.",
-        "whyItMatters": "Saved skills reaching the browser hints at reusable design prompts going mainstream.",
-        "featuredSlot": "lead",
-        "previouslyFeatured": false
-      },
-      {
-        "id": "217e5f8f1b67d4daa855f20517cc7312a7cd6851",
-        "url": "https://lovable.dev/blog/redesigned-security-view",
-        "canonicalUrl": "https://lovable.dev/blog/redesigned-security-view",
-        "title": "A redesigned Security view for your Lovable projects",
-        "source": "Lovable Blog",
-        "sourceTier": 1,
-        "categoryHint": "Tools & Releases",
-        "author": "Talia Moyal",
-        "publishedAt": "2026-12-08T14:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 1,
-          "novelty": 3,
+          "trend": 0,
+          "novelty": 5,
           "credibility": 8
         },
-        "total": 3.3,
+        "total": 4.2,
         "category": "Tools & Releases",
         "tags": [
-          "ui-generation"
+          "figma",
+          "code-to-design",
+          "design-engineering"
         ],
-        "summary": "Lovable ships a redesigned Security view for projects built on its platform.",
-        "whyItMatters": "Relevant if you hand off Lovable-built prototypes to production.",
+        "summary": "Figma recounts how it brought code into its platform, connecting implementation and design in one place.",
+        "whyItMatters": "Relevant if design and code handoff is a pain point on your team.",
         "featuredSlot": null,
         "previouslyFeatured": false
       },
       {
-        "id": "6e4402e17c8cb6bf66b6de607ff7cb037fec78ac",
-        "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
-        "canonicalUrl": "https://lovable.dev/blog/the-app-is-the-benchmark",
-        "title": "The app is the benchmark",
-        "source": "Lovable Blog",
+        "id": "a7f27c85a86a06230211d2cce81d79f3b56231fa",
+        "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        "canonicalUrl": "https://figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents",
+        "title": "How we built a data ecosystem for AI agents",
+        "source": "Figma Blog",
         "sourceTier": 1,
         "categoryHint": "Tools & Releases",
-        "author": "Lucas Fievet",
-        "publishedAt": "2026-12-11T12:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "author": null,
+        "publishedAt": "2026-12-17T21:13:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -1075,86 +1190,89 @@
           "importance": 4,
           "trend": 0,
           "novelty": 4,
-          "credibility": 6
+          "credibility": 8
+        },
+        "total": 3.6,
+        "category": "Tools & Releases",
+        "tags": [
+          "figma",
+          "agents",
+          "design-data"
+        ],
+        "summary": "Figma explains the data ecosystem it built so AI agents can work with design files and context.",
+        "whyItMatters": "Explains what agent access to design data may look like in your files.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "4cbfc223236424ac18a8b615c6bf41999c3c7052",
+        "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+        "canonicalUrl": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+        "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+        "source": "NVIDIA Technical Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": "Shokoufeh Monejzi Kouchak",
+        "publishedAt": "2026-12-16T17:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 5,
+          "credibility": 8
+        },
+        "total": 3.5,
+        "category": "Tools & Releases",
+        "tags": [
+          "agent-skills",
+          "packaging"
+        ],
+        "summary": "NVIDIA describes packaging agent skills as OCI artifacts with verification, to make skill distribution safer.",
+        "whyItMatters": "Signals how skill packaging may be standardized and signed.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "fd69828bb11bdb0f3e05bcbdbb2944923f312b8d",
+        "url": "https://lovable.dev/blog/databricks-partnership",
+        "canonicalUrl": "https://lovable.dev/blog/databricks-partnership",
+        "title": "Lovable + Databricks: From governed data to a working app, inside Databricks",
+        "source": "Lovable Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": null,
+        "publishedAt": "2026-12-14T20:00:00Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 4,
+          "credibility": 8
         },
         "total": 3.3,
         "category": "Tools & Releases",
         "tags": [
-          "ui-generation"
+          "ui-generation",
+          "data-apps"
         ],
-        "summary": "Lovable post arguing that the app a tool produces should be the measure of an AI builder, not abstract benchmarks.",
-        "whyItMatters": "Useful lens when judging prompt-to-app tools for real design work.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "dc82e89abe676064f117ccd9647bb691dbc7ee99",
-        "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-        "canonicalUrl": "https://figma.com/blog/inside-a-figma-pms-ai-toolkit",
-        "title": "Inside a Figma PM’s AI toolkit",
-        "source": "Figma Blog",
-        "sourceTier": 1,
-        "categoryHint": "Tools & Releases",
-        "author": null,
-        "publishedAt": "2026-12-09T00:04:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 0,
-          "novelty": 2,
-          "credibility": 6
-        },
-        "total": 2.5,
-        "category": "Tools & Releases",
-        "tags": [
-          "designer-workflow",
-          "figma"
-        ],
-        "summary": "Figma post describing the AI tools one of its product managers uses day to day.",
-        "whyItMatters": "Concrete tool habits to compare against your own setup.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "effdb8f670e6df079c72166c2442212dceb5760b",
-        "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
-        "canonicalUrl": "https://figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures",
-        "title": "How leaders are approaching AI adoption that endures",
-        "source": "Figma Blog",
-        "sourceTier": 1,
-        "categoryHint": "Tools & Releases",
-        "author": null,
-        "publishedAt": "2026-12-09T19:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 0,
-          "novelty": 2,
-          "credibility": 6
-        },
-        "total": 2.5,
-        "category": "Tools & Releases",
-        "tags": [
-          "designer-workflow"
-        ],
-        "summary": "Figma post on how company leaders are approaching AI adoption so it sticks inside teams.",
-        "whyItMatters": "Framing you can borrow when pitching AI practices to your own team.",
+        "summary": "Lovable and Databricks integrate so teams can build apps from governed data inside Databricks.",
+        "whyItMatters": "Shows prompt-built apps moving into enterprise data stacks.",
         "featuredSlot": null,
         "previouslyFeatured": false
       }
@@ -1162,16 +1280,16 @@
     "Policy & Safety": [],
     "Business": [
       {
-        "id": "3ce54a81c8537bfa68379555d9b932077f9f5825",
-        "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-        "canonicalUrl": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
-        "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+        "id": "c8e41075ba2c5d72ed578ba9635cb42943832c22",
+        "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+        "canonicalUrl": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+        "title": "Lovable now lets you vibe-code native iOS and Android apps",
         "source": "TechCrunch: AI",
         "sourceTier": 2,
         "categoryHint": "Business",
-        "author": "Aisha Malik",
-        "publishedAt": "2026-12-10T16:00:00Z",
-        "fetchedAt": "2026-12-14T11:07:41Z",
+        "author": "Sarah Perez",
+        "publishedAt": "2026-12-17T18:09:35Z",
+        "fetchedAt": "2026-12-21T11:09:01Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -1181,34 +1299,290 @@
           "crossSourceCount": 1
         },
         "scores": {
-          "importance": 3,
+          "importance": 5,
           "trend": 1,
           "novelty": 3,
           "credibility": 6
         },
-        "total": 3,
+        "total": 3.7,
         "category": "Business",
         "tags": [
-          "design-tools"
+          "ui-generation",
+          "mobile",
+          "vibe-coding"
         ],
-        "summary": "TechCrunch reports the Muse AI product now integrates with Adobe, HubSpot and other business platforms.",
-        "whyItMatters": "Watch if your design stack touches Adobe and connected marketing tools.",
+        "summary": "TechCrunch covers Lovable adding native iOS and Android app building from prompts.",
+        "whyItMatters": "Independent coverage of the Lovable mobile launch.",
         "featuredSlot": null,
         "previouslyFeatured": false
       }
     ],
     "Opinion": [
       {
-        "id": "c4452f119324a94d2637f7721dcff957518824fc",
-        "url": "https://www.designsystemscollective.com/building-an-ai-ready-design-system-4f123dfeb094?source=rss----dbd299f90c1d---4",
-        "canonicalUrl": "https://designsystemscollective.com/building-an-ai-ready-design-system-4f123dfeb094?source=rss----dbd299f90c1d---4",
-        "title": "Building an AI Ready Design System",
+        "id": "410e77a0678cc570735033b7380b022700bf5a43",
+        "url": "https://www.designsystemscollective.com/meet-the-agent-team-behind-our-design-system-3032a750ae9f?source=rss----dbd299f90c1d---4",
+        "canonicalUrl": "https://designsystemscollective.com/meet-the-agent-team-behind-our-design-system-3032a750ae9f?source=rss----dbd299f90c1d---4",
+        "title": "Meet the agent team behind our design system",
         "source": "Design Systems Collective",
         "sourceTier": 2,
         "categoryHint": "Opinion",
-        "author": "Jake Strickler",
-        "publishedAt": "2026-12-11T11:08:19Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "author": "Melina Kukkasela",
+        "publishedAt": "2026-12-18T11:34:40Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 0,
+          "novelty": 5,
+          "credibility": 6
+        },
+        "total": 3.9,
+        "category": "Opinion",
+        "tags": [
+          "design-systems",
+          "agents"
+        ],
+        "summary": "A Design Systems Collective piece on running a team of agents around a design system.",
+        "whyItMatters": "Ideas for letting agents maintain system consistency.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "45885927bd74ec57ff86df4982cb15a94f936557",
+        "url": "https://medium.com/design-bootcamp/what-is-a-design-harness-e9d339a6f38f?source=rss------ai_design-5",
+        "canonicalUrl": "https://medium.com/design-bootcamp/what-is-a-design-harness-e9d339a6f38f?source=rss------ai_design-5",
+        "title": "What is a Design Harness?",
+        "source": "Medium: ai-design tag",
+        "sourceTier": 3,
+        "categoryHint": "Opinion",
+        "author": "Aneetta Davis",
+        "publishedAt": "2026-12-16T16:42:42Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 1,
+          "novelty": 5,
+          "credibility": 4
+        },
+        "total": 3.9,
+        "category": "Opinion",
+        "tags": [
+          "agent-skills",
+          "design-harness",
+          "designer-workflow"
+        ],
+        "summary": "A post asking what a design harness is for working with AI agents.",
+        "whyItMatters": "Concept to explore for structuring agent design work.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "93262d390dd2d750557a4bc2c8b65f64d7f2ec4b",
+        "url": "https://www.designsystemscollective.com/before-an-ai-can-build-a-screen-it-needs-a-company-to-work-in-652422278634?source=rss----dbd299f90c1d---4",
+        "canonicalUrl": "https://designsystemscollective.com/before-an-ai-can-build-a-screen-it-needs-a-company-to-work-in-652422278634?source=rss----dbd299f90c1d---4",
+        "title": "Before an AI can build a screen, it needs a company to work in",
+        "source": "Design Systems Collective",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Carol Sánchez Agenjo",
+        "publishedAt": "2026-12-16T11:07:23Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 0,
+          "novelty": 5,
+          "credibility": 5
+        },
+        "total": 3.8,
+        "category": "Opinion",
+        "tags": [
+          "design-systems",
+          "ui-generation"
+        ],
+        "summary": "The author says AI needs company context before it can build a screen well.",
+        "whyItMatters": "Context packaging is key to usable generated screens.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "b0192429e5bf878d48ad4f1756d3d1e77f659261",
+        "url": "https://www.designsystemscollective.com/work-log-12-did-the-ai-built-button-really-use-the-component-code-f51787af5415?source=rss----dbd299f90c1d---4",
+        "canonicalUrl": "https://designsystemscollective.com/work-log-12-did-the-ai-built-button-really-use-the-component-code-f51787af5415?source=rss----dbd299f90c1d---4",
+        "title": "Work Log 12: Did the AI-built button really use the component code?",
+        "source": "Design Systems Collective",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Jumi Jeong",
+        "publishedAt": "2026-12-17T11:08:35Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 1,
+          "novelty": 5,
+          "credibility": 5
+        },
+        "total": 3.7,
+        "category": "Opinion",
+        "tags": [
+          "design-systems",
+          "ui-generation"
+        ],
+        "summary": "A work log testing whether an AI-built button actually reused the design system's component code.",
+        "whyItMatters": "A check you can repeat on your own AI-generated UI.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "833342e8015d0b8d7ba793a97b057c13b3bb0b60",
+        "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+        "canonicalUrl": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+        "title": "AI made our prototypes look finished before anyone decided anything",
+        "source": "UX Collective",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Hoang Nguyen",
+        "publishedAt": "2026-12-16T22:41:46Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 0,
+          "novelty": 4,
+          "credibility": 5
+        },
+        "total": 3.5,
+        "category": "Opinion",
+        "tags": [
+          "prototyping",
+          "designer-workflow"
+        ],
+        "summary": "An essay on how AI prototypes look finished before teams have made decisions.",
+        "whyItMatters": "A caution on polish hiding unmade design decisions.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "3b58ac7916a61830d22f76519f21945d2db63cc5",
+        "url": "https://www.designsystemscollective.com/your-agent-is-telling-you-which-tokens-are-missing-f5e6223a386d?source=rss----dbd299f90c1d---4",
+        "canonicalUrl": "https://designsystemscollective.com/your-agent-is-telling-you-which-tokens-are-missing-f5e6223a386d?source=rss----dbd299f90c1d---4",
+        "title": "Your Agent Is Telling You Which Tokens Are Missing",
+        "source": "Design Systems Collective",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Stephan Simorka",
+        "publishedAt": "2026-12-17T11:07:28Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 0,
+          "novelty": 5,
+          "credibility": 5
+        },
+        "total": 3.4,
+        "category": "Opinion",
+        "tags": [
+          "design-tokens",
+          "agents",
+          "design-systems"
+        ],
+        "summary": "The author argues that agent output can reveal which design tokens a system is missing.",
+        "whyItMatters": "Use generated UI as a gap check for your tokens.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "380eb905e43db1af4301d43be026cff946925be3",
+        "url": "https://www.designsystemscollective.com/your-agentic-design-system-should-fix-yesterdays-problems-too-ba60ebc786b1?source=rss----dbd299f90c1d---4",
+        "canonicalUrl": "https://designsystemscollective.com/your-agentic-design-system-should-fix-yesterdays-problems-too-ba60ebc786b1?source=rss----dbd299f90c1d---4",
+        "title": "Your Agentic Design System Should Fix Yesterday’s Problems, Too",
+        "source": "Design Systems Collective",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Matthew Stephens",
+        "publishedAt": "2026-12-16T11:07:54Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 0,
+          "novelty": 4,
+          "credibility": 5
+        },
+        "total": 3.2,
+        "category": "Opinion",
+        "tags": [
+          "design-systems",
+          "agents"
+        ],
+        "summary": "An argument that an agentic design system should also address past problems, not just new ones.",
+        "whyItMatters": "Shapes how you scope agent work on a design system.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "f4190d08132d0be10b9bec971626bbcb4bec222c",
+        "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261214",
+        "canonicalUrl": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261214",
+        "title": "UX Roundup: Ragnarök | New AI Heuristics | AI Still Early | Stated vs. Revealed Preferences for AI Features | AI Simulating Users as Practice | Nano Banana 3 | GPT-6.3 Astra",
+        "source": "Jakob Nielsen on UX",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Jakob Nielsen",
+        "publishedAt": "2026-12-14T12:21:33Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -1218,245 +1592,33 @@
           "crossSourceCount": 2
         },
         "scores": {
-          "importance": 4,
-          "trend": 1,
-          "novelty": 3,
-          "credibility": 6
-        },
-        "total": 3.3,
-        "category": "Opinion",
-        "tags": [
-          "design-systems"
-        ],
-        "summary": "Essay on preparing a design system so AI tools can use it reliably.",
-        "whyItMatters": "Gives you a starting list for making your system machine-readable.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "04a56efe2ff84601b4d87c3b3bde069df8863774",
-        "url": "https://www.designsystemscollective.com/your-component-library-is-becoming-an-api-for-agents-2c8e32a601f9?source=rss----dbd299f90c1d---4",
-        "canonicalUrl": "https://designsystemscollective.com/your-component-library-is-becoming-an-api-for-agents-2c8e32a601f9?source=rss----dbd299f90c1d---4",
-        "title": "Your Component Library is Becoming an API for Agents",
-        "source": "Design Systems Collective",
-        "sourceTier": 2,
-        "categoryHint": "Opinion",
-        "author": "Pir Ahmed",
-        "publishedAt": "2026-12-10T08:39:04Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 4,
-          "trend": 0,
-          "novelty": 4,
-          "credibility": 5
-        },
-        "total": 3.2,
-        "category": "Opinion",
-        "tags": [
-          "design-systems"
-        ],
-        "summary": "Argues component libraries are turning into APIs that AI agents consume.",
-        "whyItMatters": "Suggests treating component docs and props as agent-facing interfaces.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "21077de47fdcb5953311b4b7c8d03c7d5ade7493",
-        "url": "https://www.designsystemscollective.com/your-ai-made-ui-looks-generic-because-it-never-got-a-brief-97b6eff20289?source=rss----dbd299f90c1d---4",
-        "canonicalUrl": "https://designsystemscollective.com/your-ai-made-ui-looks-generic-because-it-never-got-a-brief-97b6eff20289?source=rss----dbd299f90c1d---4",
-        "title": "DESIGN.md: The Brief That Stops Your AI-Made UI Looking Generic",
-        "source": "Design Systems Collective",
-        "sourceTier": 2,
-        "categoryHint": "Opinion",
-        "author": "Ketan Damle",
-        "publishedAt": "2026-12-13T12:07:30Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 4,
-          "trend": 0,
-          "novelty": 4,
-          "credibility": 5
-        },
-        "total": 3.2,
-        "category": "Opinion",
-        "tags": [
-          "agent-skills",
-          "ui-generation"
-        ],
-        "summary": "Article on using a DESIGN.md brief so AI-generated interfaces avoid looking generic.",
-        "whyItMatters": "A file-based brief is a cheap way to steer generated UI toward your style.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "91e1fd92eed68dd67274359ad0243a3236c78bc4",
-        "url": "https://medium.com/design-bootcamp/from-checker-to-teammate-what-changes-when-a-design-team-goes-ai-native-49f2c8f76f26?source=rss----48e972f5c24e---4",
-        "canonicalUrl": "https://medium.com/design-bootcamp/from-checker-to-teammate-what-changes-when-a-design-team-goes-ai-native-49f2c8f76f26?source=rss----48e972f5c24e---4",
-        "title": "From checker to teammate: what changes when a design team goes AI-native",
-        "source": "Bootcamp (UX publication)",
-        "sourceTier": 3,
-        "categoryHint": "Opinion",
-        "author": "Zara Soltani",
-        "publishedAt": "2026-12-11T17:48:59Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 4,
-          "trend": 0,
-          "novelty": 3,
-          "credibility": 4
-        },
-        "total": 2.8,
-        "category": "Opinion",
-        "tags": [
-          "designer-workflow"
-        ],
-        "summary": "Article on how a design team's role shifts when it becomes AI-native.",
-        "whyItMatters": "Frames how team roles may change as AI takes on checks.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "3611f8c9fbc25bb5c33d2ea1fe2bdb6fab9dbc02",
-        "url": "https://www.designsystemscollective.com/the-crit-is-the-part-your-agents-cant-read-e45ede995556?source=rss----dbd299f90c1d---4",
-        "canonicalUrl": "https://designsystemscollective.com/the-crit-is-the-part-your-agents-cant-read-e45ede995556?source=rss----dbd299f90c1d---4",
-        "title": "The crit is the part your agents can’t read",
-        "source": "Design Systems Collective",
-        "sourceTier": 2,
-        "categoryHint": "Opinion",
-        "author": "Shane P Williams",
-        "publishedAt": "2026-12-10T12:36:56Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
           "importance": 3,
-          "trend": 0,
-          "novelty": 4,
-          "credibility": 4
-        },
-        "total": 2.7,
-        "category": "Opinion",
-        "tags": [
-          "designer-workflow"
-        ],
-        "summary": "Essay on why design critique is hard for AI agents to take part in.",
-        "whyItMatters": "Argues for keeping human critique in an agent-heavy process.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "81bfde77129eaf14cc295d333e6ddf4bda178e45",
-        "url": "https://www.designsystemscollective.com/challenges-of-building-a-design-system-with-ai-as-a-designer-bb235da33d6a?source=rss----dbd299f90c1d---4",
-        "canonicalUrl": "https://designsystemscollective.com/challenges-of-building-a-design-system-with-ai-as-a-designer-bb235da33d6a?source=rss----dbd299f90c1d---4",
-        "title": "Challenges of building a design system with AI as a designer",
-        "source": "Design Systems Collective",
-        "sourceTier": 2,
-        "categoryHint": "Opinion",
-        "author": "Taesik Choi",
-        "publishedAt": "2026-12-14T06:39:18Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 0,
+          "trend": 2,
           "novelty": 3,
           "credibility": 5
         },
-        "total": 2.6,
-        "category": "Opinion",
-        "tags": [
-          "design-systems",
-          "designer-workflow"
-        ],
-        "summary": "A designer reflects on the difficulties of building a design system with AI as the main aid.",
-        "whyItMatters": "Honest pitfalls to expect before leaning on AI for system work.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "8a548fa01e01b441fd16afdb040d387412c6b7a7",
-        "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261211",
-        "canonicalUrl": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261211",
-        "title": "UX Roundup: Facets of Intent | Sovereign AI | Double Agents | Google Opt-Out | Neurodivergence | AI Christmas",
-        "source": "Jakob Nielsen on UX",
-        "sourceTier": 2,
-        "categoryHint": "Opinion",
-        "author": "Jakob Nielsen",
-        "publishedAt": "2026-12-11T12:21:32Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 0,
-          "novelty": 2,
-          "credibility": 6
-        },
-        "total": 2.5,
+        "total": 3.1,
         "category": "Opinion",
         "tags": [
           "designer-workflow",
           "ux-research"
         ],
-        "summary": "Nielsen's weekly roundup of UX and AI topics including intent, sovereign AI and agents.",
-        "whyItMatters": "Skim for quick pointers on where UX thinking is moving.",
+        "summary": "Jakob Nielsen's roundup touches AI heuristics, simulated users and stated versus revealed preferences for AI features.",
+        "whyItMatters": "A quick scan of UX research angles on AI features.",
         "featuredSlot": null,
         "previouslyFeatured": false
       },
       {
-        "id": "dbc5960a2a015ced6428348cada119bfcaf474a8",
-        "url": "https://medium.com/@ryanmarfone/your-design-system-is-now-an-instruction-manual-for-machines-06f2cad89455?source=rss------ai_design-5",
-        "canonicalUrl": "https://medium.com/@ryanmarfone/your-design-system-is-now-an-instruction-manual-for-machines-06f2cad89455?source=rss------ai_design-5",
-        "title": "Your Design System Is Now an Instruction Manual for Machines",
-        "source": "Medium: ai-design tag",
+        "id": "1eb50732626e15d016153dff0c157c11d4bec813",
+        "url": "https://medium.com/design-bootcamp/your-users-are-correcting-your-ai-for-free-you-are-throwing-it-away-b6476557cc12?source=rss----48e972f5c24e---4",
+        "canonicalUrl": "https://medium.com/design-bootcamp/your-users-are-correcting-your-ai-for-free-you-are-throwing-it-away-b6476557cc12?source=rss----48e972f5c24e---4",
+        "title": "Your users are correcting your AI for free. You are throwing it away",
+        "source": "Bootcamp (UX publication)",
         "sourceTier": 3,
         "categoryHint": "Opinion",
-        "author": "Ryan Marfone",
-        "publishedAt": "2026-12-07T14:48:21Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "author": "Vinay Acharya",
+        "publishedAt": "2026-12-20T10:35:48Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -1466,32 +1628,33 @@
           "crossSourceCount": 1
         },
         "scores": {
-          "importance": 3,
+          "importance": 4,
           "trend": 0,
-          "novelty": 3,
+          "novelty": 4,
           "credibility": 4
         },
-        "total": 2.4,
+        "total": 3,
         "category": "Opinion",
         "tags": [
-          "design-systems"
+          "ai-ux",
+          "feedback"
         ],
-        "summary": "Opinion that design systems now work as instruction manuals for machines.",
-        "whyItMatters": "Another prompt to document your system for AI use.",
+        "summary": "The author argues that user corrections of AI output are valuable data teams discard.",
+        "whyItMatters": "Design feedback loops that capture user corrections.",
         "featuredSlot": null,
         "previouslyFeatured": false
       },
       {
-        "id": "7a70bb0886bcbd5489852743f20afba61b738d32",
-        "url": "https://medium.com/@vicentegrafico.com/when-building-is-free-judgment-decides-everything-8fe5bc778567?source=rss------ai_design-5",
-        "canonicalUrl": "https://medium.com/@vicentegrafico.com/when-building-is-free-judgment-decides-everything-8fe5bc778567?source=rss------ai_design-5",
-        "title": "When building is free, judgment decides everything",
-        "source": "Medium: ai-design tag",
+        "id": "867e5b714f4b0480f1d42fa616bcdecfd17351dd",
+        "url": "https://medium.com/design-bootcamp/your-ai-is-not-slow-it-is-silent-while-it-thinks-450d64e0763c?source=rss----48e972f5c24e---4",
+        "canonicalUrl": "https://medium.com/design-bootcamp/your-ai-is-not-slow-it-is-silent-while-it-thinks-450d64e0763c?source=rss----48e972f5c24e---4",
+        "title": "Your AI is not slow. It is silent while it thinks",
+        "source": "Bootcamp (UX publication)",
         "sourceTier": 3,
         "categoryHint": "Opinion",
-        "author": "Vicente G.",
-        "publishedAt": "2026-12-07T18:21:56Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
+        "author": "Vinay Acharya",
+        "publishedAt": "2026-12-21T07:54:44Z",
+        "fetchedAt": "2026-12-21T11:09:02Z",
         "signals": {
           "hnPoints": null,
           "hnComments": null,
@@ -1501,62 +1664,27 @@
           "crossSourceCount": 1
         },
         "scores": {
-          "importance": 3,
+          "importance": 4,
           "trend": 0,
-          "novelty": 3,
+          "novelty": 4,
           "credibility": 4
         },
-        "total": 2.4,
+        "total": 3,
         "category": "Opinion",
         "tags": [
-          "designer-workflow"
+          "ai-ux",
+          "loading-states"
         ],
-        "summary": "Essay arguing judgment matters most when building becomes cheap.",
-        "whyItMatters": "Supports investing in taste and decision-making skills.",
-        "featuredSlot": null,
-        "previouslyFeatured": false
-      },
-      {
-        "id": "776a99f0b2df1c75a4e589914eb1a1c65da0682d",
-        "url": "https://medium.com/@qreamdesign/ai-in-the-branding-process-what-we-automate-what-stays-human-d29101386287?source=rss------ai_design-5",
-        "canonicalUrl": "https://medium.com/@qreamdesign/ai-in-the-branding-process-what-we-automate-what-stays-human-d29101386287?source=rss------ai_design-5",
-        "title": "AI in the branding process: what we automate, what stays human",
-        "source": "Medium: ai-design tag",
-        "sourceTier": 3,
-        "categoryHint": "Opinion",
-        "author": "Qream Design Agency",
-        "publishedAt": "2026-12-08T18:56:39Z",
-        "fetchedAt": "2026-12-14T11:07:42Z",
-        "signals": {
-          "hnPoints": null,
-          "hnComments": null,
-          "redditScore": null,
-          "githubStars": null,
-          "githubStarsDelta": null,
-          "crossSourceCount": 1
-        },
-        "scores": {
-          "importance": 3,
-          "trend": 0,
-          "novelty": 3,
-          "credibility": 4
-        },
-        "total": 2.4,
-        "category": "Opinion",
-        "tags": [
-          "designer-workflow",
-          "visual-design"
-        ],
-        "summary": "Agency view on which branding tasks it automates with AI and which stay human.",
-        "whyItMatters": "Useful split for deciding what to delegate to AI in branding.",
+        "summary": "An essay on the silent wait while AI thinks and how interfaces can respond.",
+        "whyItMatters": "Prompts better feedback states in AI products.",
         "featuredSlot": null,
         "previouslyFeatured": false
       }
     ]
   },
   "stats": {
-    "collected": 71,
-    "afterDedupe": 71,
-    "ranked": 48
+    "collected": 74,
+    "afterDedupe": 73,
+    "ranked": 52
   }
 }

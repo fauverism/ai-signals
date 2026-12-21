@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-21",
+  "batch": 2,
+  "items": [
+    {
+      "id": "55976973258c69af06254c25b8ac0ab3a2f60bab",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "agentic-ai",
+        "designer-workflow"
+      ],
+      "summary": "Creative Bloq explains what agentic AI means for creative professionals and their tools.",
+      "whyItMatters": "Plain-language framing of agents for creative roles.",
+      "organization": "creative bloq"
+    },
+    {
+      "id": "cea0cdd8f79be00a9aeb6f4c72d21d4c52cdff50",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow",
+        "ai-adoption"
+      ],
+      "summary": "An essay arguing that choosing the cautious AI path can leave teams behind.",
+      "whyItMatters": "A viewpoint to weigh against your team's AI caution.",
+      "organization": "ux collective"
+    },
+    {
+      "id": "f6ffaf2c18aac582c4f764b855bb5c5fecd4dad0",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 5,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "designer-workflow",
+        "jobs"
+      ],
+      "summary": "Fast Company reports on a group trying to measure how many creative jobs are being lost to AI.",
+      "whyItMatters": "Data on role change may inform your own planning.",
+      "organization": "fast company"
+    },
+    {
+      "id": "c8e41075ba2c5d72ed578ba9635cb42943832c22",
+      "scores": {
+        "importance": 5,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 6
+      },
+      "category": "Business",
+      "tags": [
+        "ui-generation",
+        "mobile",
+        "vibe-coding"
+      ],
+      "summary": "TechCrunch covers Lovable adding native iOS and Android app building from prompts.",
+      "whyItMatters": "Independent coverage of the Lovable mobile launch.",
+      "organization": "lovable"
+    },
+    {
+      "id": "b0192429e5bf878d48ad4f1756d3d1e77f659261",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 5,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "ui-generation"
+      ],
+      "summary": "A work log testing whether an AI-built button actually reused the design system's component code.",
+      "whyItMatters": "A check you can repeat on your own AI-generated UI.",
+      "organization": "design systems collective"
+    },
+    {
+      "id": "1dc855d8b39c78b6a68650c4cf33bdc88fc687b7",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "ui-generation"
+      ],
+      "summary": "A designer's reflections on what to settle before letting AI build another interface component.",
+      "whyItMatters": "Prompts you to prepare the system before generating UI.",
+      "organization": "design systems collective"
+    },
+    {
+      "id": "3b58ac7916a61830d22f76519f21945d2db63cc5",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 5,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-tokens",
+        "agents",
+        "design-systems"
+      ],
+      "summary": "The author argues that agent output can reveal which design tokens a system is missing.",
+      "whyItMatters": "Use generated UI as a gap check for your tokens.",
+      "organization": "design systems collective"
+    },
+    {
+      "id": "e92f8f9a327909ffdf8982a03f31175ae0eb6a43",
+      "scores": {
+        "importance": 6,
+        "trend": 0,
+        "novelty": 5,
+        "credibility": 8
+      },
+      "category": "Tutorials",
+      "tags": [
+        "accessibility",
+        "vibe-coding"
+      ],
+      "summary": "Smashing Magazine examines accessibility problems that arise when interfaces are vibe-coded.",
+      "whyItMatters": "Directly useful checks before shipping AI-built UI.",
+      "organization": "smashing magazine"
+    },
+    {
+      "id": "833342e8015d0b8d7ba793a97b057c13b3bb0b60",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "prototyping",
+        "designer-workflow"
+      ],
+      "summary": "An essay on how AI prototypes look finished before teams have made decisions.",
+      "whyItMatters": "A caution on polish hiding unmade design decisions.",
+      "organization": "ux collective"
+    },
+    {
+      "id": "7d8c20f127f82224c4b032ef712e96c44c10499b",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "adobe",
+        "ai-controls"
+      ],
+      "summary": "Fast Company reports that Adobe made opting out of AI features easier.",
+      "whyItMatters": "Know where your Adobe AI settings now live.",
+      "organization": "adobe"
+    },
+    {
+      "id": "74f8784d8a691730cd34cecb786a4f21a2ac16f4",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "Tutorials",
+      "tags": [
+        "agent-skills",
+        "evaluation"
+      ],
+      "summary": "ByteByteGo describes how Uber evaluates a very large monthly volume of agentic skill calls.",
+      "whyItMatters": "Shows how skill quality gets measured at scale.",
+      "organization": "uber"
+    },
+    {
+      "id": "380eb905e43db1af4301d43be026cff946925be3",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "agents"
+      ],
+      "summary": "An argument that an agentic design system should also address past problems, not just new ones.",
+      "whyItMatters": "Shapes how you scope agent work on a design system.",
+      "organization": "design systems collective"
+    },
+    {
+      "id": "93262d390dd2d750557a4bc2c8b65f64d7f2ec4b",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 5,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "ui-generation"
+      ],
+      "summary": "The author says AI needs company context before it can build a screen well.",
+      "whyItMatters": "Context packaging is key to usable generated screens.",
+      "organization": "design systems collective"
+    },
+    {
+      "id": "9c8ae72f46f04aac00de07eabd34eeddcfef0b8e",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-ethics"
+      ],
+      "summary": "An opinion piece placing responsibility for AI harms on the people who own it.",
+      "whyItMatters": "Part of the ethics debate around AI in design.",
+      "organization": "ux collective"
+    },
+    {
+      "id": "a8c14297a7ccf275554446a1a14772a4fa813118",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-patterns",
+        "ai-ux"
+      ],
+      "summary": "An essay applying an older design solution to a new AI interface problem.",
+      "whyItMatters": "A pattern idea for AI product UX.",
+      "organization": "ux collective"
+    },
+    {
+      "id": "af5cf9c1e4c15b7ce579fa7f2bd1d22492a4e63d",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "workflow",
+        "llm-pipelines"
+      ],
+      "summary": "A practitioner reflects on building many LLM pipelines and finding design the hard part.",
+      "whyItMatters": "Reminder that design work remains central in AI pipelines.",
+      "organization": "towards data science"
+    },
+    {
+      "id": "867e5b714f4b0480f1d42fa616bcdecfd17351dd",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-ux",
+        "loading-states"
+      ],
+      "summary": "An essay on the silent wait while AI thinks and how interfaces can respond.",
+      "whyItMatters": "Prompts better feedback states in AI products.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "101ad933f1e5c7378eb1b57ce497e52dbf7bc309",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 4,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-ux",
+        "agents"
+      ],
+      "summary": "A piece arguing app stores will give way to agent stores.",
+      "whyItMatters": "A speculative view on distribution for AI products.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "555ad0e9ee9591bda580f238cfeac805bc217cc7",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "News",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "A link shared via Sidebar under the title Good Rag, with little in the metadata to say more.",
+      "whyItMatters": "Low-signal link; check the source before relying on it.",
+      "organization": "sidebar"
+    },
+    {
+      "id": "3fe828805fa0a23ce5ccf507401d9be9c5bbd6b1",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-policy"
+      ],
+      "summary": "An essay on Korea's approach to the AI race through a phone number.",
+      "whyItMatters": "Peripheral to design; a regional policy angle.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "1eb50732626e15d016153dff0c157c11d4bec813",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-ux",
+        "feedback"
+      ],
+      "summary": "The author argues that user corrections of AI output are valuable data teams discard.",
+      "whyItMatters": "Design feedback loops that capture user corrections.",
+      "organization": "bootcamp"
+    },
+    {
+      "id": "581a36be50d69dd91184baed31ebf91a429e07dc",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "image-editing",
+        "designer-workflow"
+      ],
+      "summary": "A post on layer-aware AI for compositing packaging and banners to cut masking time.",
+      "whyItMatters": "A workflow example for batch production design.",
+      "organization": "medium"
+    },
+    {
+      "id": "921d3c7ebdfaaccd24783480f2640c3b24875711",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Tutorials",
+      "tags": [
+        "model-review"
+      ],
+      "summary": "A UX Planet author reviews a product called OpenAI Skydive.",
+      "whyItMatters": "Community opinion; check against official sources.",
+      "organization": "openai"
+    },
+    {
+      "id": "14ba1ae9c0d59f1caa791b1d191bdc203f756a9b",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "News",
+      "tags": [
+        "accessibility",
+        "ai-ux"
+      ],
+      "summary": "A link in Sidebar asking whether accessibility reduces the cost of AI.",
+      "whyItMatters": "Adds an accessibility angle to AI discussion.",
+      "organization": "sidebar"
+    },
+    {
+      "id": "0059abc342d96c31b3e5a0de218512bbefd8f6c2",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow",
+        "briefs"
+      ],
+      "summary": "Dribbble discusses issues in AI-written project briefs, based on its requests.",
+      "whyItMatters": "Tips for vetting AI-written briefs.",
+      "organization": "dribbble"
+    },
+    {
+      "id": "1658894eb4e1f17d4e44c3763c6955bc3d17a13e",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "branding",
+        "designer-workflow"
+      ],
+      "summary": "A Dribbble story on building a brand for an AI-focused studio.",
+      "whyItMatters": "Branding case study with an AI angle.",
+      "organization": "dribbble"
+    },
+    {
+      "id": "eec79bca4450dbd550d13fc2d3d4f6d8ae6925ee",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 4
+      },
+      "category": "Tutorials",
+      "tags": [
+        "agent-skills",
+        "ui-generation",
+        "claude"
+      ],
+      "summary": "A tutorial on avoiding the vibe-coded look when building interfaces with Claude.",
+      "whyItMatters": "Practical steps to raise generated UI quality.",
+      "organization": "ux planet"
+    },
+    {
+      "id": "049a27f0fc8e05fe7497da8877c45c66fb986f85",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 3
+      },
+      "category": "News",
+      "tags": [
+        "ai-ethics"
+      ],
+      "summary": "A Sidebar link on keeping control over how much AI is in your life.",
+      "whyItMatters": "Adjacent reading on personal AI boundaries.",
+      "organization": "sidebar"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "7d1ac3b2f810ffef36884694f5227cfb34075436",
+      "reason": "listicle"
+    },
+    {
+      "id": "3d167c0e4d411c3cc82c58c30132bbe0d33689a5",
+      "reason": "listicle"
+    }
+  ],
+  "clusterLabels": [],
+  "fetches": []
+}
