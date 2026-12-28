@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-28",
+  "batch": 2,
+  "items": [
+    {
+      "id": "005dd6ae7aabf847c9054eff32a7387e3e3f767c",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "News",
+      "tags": [
+        "agent-ux"
+      ],
+      "summary": "Sidebar link to a piece on a universe for agents; the title says little about specifics.",
+      "whyItMatters": "Possibly relevant to agent-facing interfaces.",
+      "organization": "independent"
+    },
+    {
+      "id": "64270827c7c4d449243251aec0d03ea4dd46562a",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 4
+      },
+      "category": "Tutorials",
+      "tags": [
+        "figma",
+        "designer-workflow"
+      ],
+      "summary": "Indonesian-language walkthrough of going from a business requirements document to Figma using AI and the Figma connector.",
+      "whyItMatters": "Shows an AI-to-Figma workflow in practice.",
+      "organization": "figma"
+    },
+    {
+      "id": "8e58310313b1e2f6e7d55f04f0b09ba28480427e",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "ui-generation",
+        "user-research"
+      ],
+      "summary": "A front-end developer's view on whether AI can generate good designs from raw user data.",
+      "whyItMatters": "Developer perspective on the same question as a similar post this week.",
+      "organization": "independent"
+    },
+    {
+      "id": "20a96c14b000fb1dd69278d53127a49fdd24eac7",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "News",
+      "tags": [
+        "ai-vision"
+      ],
+      "summary": "Sidebar link on AI's limits in seeing; the title gives few details.",
+      "whyItMatters": "May bear on visual-understanding limits in design tools.",
+      "organization": "independent"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "63066784aac5eccbd23361dd9637fcbd692fde91",
+      "reason": "listicle"
+    },
+    {
+      "id": "805e16ff03350afbce6420b02ea9a3052737e987",
+      "reason": "listicle"
+    }
+  ],
+  "clusterLabels": [],
+  "fetches": []
+}

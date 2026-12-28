@@ -1,0 +1,1071 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T11:09:56Z",
+  "editorNote": "A quiet holiday week. Skills kept spreading: a paper proposes a security check before agent skills are published, and Google is turning Gemini Gems into skills. On the build side, Lovable moved its generated previews to a new runtime. Most of the rest was year-end looking back, on how the designer role changed and who keeps a design system honest when AI writes the UI code.",
+  "lead": {
+    "id": "4a08490851f6799a43fc76ed287faefd5e58c253",
+    "url": "https://tldr.takara.ai/p/2612.38115",
+    "canonicalUrl": "https://tldr.takara.ai/p/2612.38115",
+    "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+    "source": "Hugging Face Daily Papers",
+    "sourceTier": 1,
+    "categoryHint": "Research",
+    "author": null,
+    "publishedAt": "2026-12-23T01:04:20Z",
+    "fetchedAt": "2026-12-28T11:09:02Z",
+    "signals": {
+      "hnPoints": null,
+      "hnComments": null,
+      "redditScore": null,
+      "githubStars": null,
+      "githubStarsDelta": null,
+      "crossSourceCount": 1
+    },
+    "scores": {
+      "importance": 5,
+      "trend": 0,
+      "novelty": 6,
+      "credibility": 7
+    },
+    "total": 4.3,
+    "category": "Research",
+    "tags": [
+      "agent-skills",
+      "security"
+    ],
+    "summary": "Paper describing a security check that runs on agent skills before they are published, aimed at catching unsafe packaged instructions.",
+    "whyItMatters": "If you share or install skills, expect vetting steps like this to become normal.",
+    "featuredSlot": "lead",
+    "previouslyFeatured": false
+  },
+  "top": [
+    {
+      "id": "fa6de52358d4bfd4c00cbcf8afbf216593fcd70e",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "canonicalUrl": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "source": "WIRED: AI",
+      "sourceTier": 2,
+      "categoryHint": "News",
+      "author": "David Nield",
+      "publishedAt": "2026-12-26T10:30:00Z",
+      "fetchedAt": "2026-12-28T11:09:01Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "scores": {
+        "importance": 4,
+        "trend": 3,
+        "novelty": 5,
+        "credibility": 6
+      },
+      "total": 4.3,
+      "category": "News",
+      "tags": [
+        "agent-skills",
+        "gemini"
+      ],
+      "summary": "WIRED reports that Google Gemini Gems are being turned into skills, available free to all users.",
+      "whyItMatters": "Skills are spreading across assistants, so portable design instructions matter more.",
+      "featuredSlot": "top",
+      "previouslyFeatured": false
+    },
+    {
+      "id": "fe7c082293dfbaaabc00c69bfaa05c86772923b1",
+      "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+      "canonicalUrl": "https://lovable.dev/blog/every-preview-runs-on-oj",
+      "title": "Every Lovable preview now runs on OJ",
+      "source": "Lovable Blog",
+      "sourceTier": 1,
+      "categoryHint": "Tools & Releases",
+      "author": "Raphael Amorim",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "fetchedAt": "2026-12-28T11:09:02Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 5,
+        "credibility": 8
+      },
+      "total": 4.2,
+      "category": "Tools & Releases",
+      "tags": [
+        "ui-generation",
+        "lovable"
+      ],
+      "summary": "Lovable says its generated app previews now run on a new runtime called OJ. The post comes from the company itself and covers how previews are served.",
+      "whyItMatters": "Previews are where you judge generated UI, so changes here affect how you review it.",
+      "featuredSlot": "top",
+      "previouslyFeatured": false
+    },
+    {
+      "id": "5c6eb5b979356888fb867b9f4b0cbe0c87011dd8",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "canonicalUrl": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+      "title": "Designing AI Recommendations Users Can Own",
+      "source": "Smashing Magazine",
+      "sourceTier": 2,
+      "categoryHint": "Tutorials",
+      "author": "Victor Yocco",
+      "publishedAt": "2026-12-22T13:00:00Z",
+      "fetchedAt": "2026-12-28T11:09:02Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "scores": {
+        "importance": 5,
+        "trend": 1,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "total": 3.9,
+      "category": "Tutorials",
+      "tags": [
+        "ux-patterns",
+        "ai-products"
+      ],
+      "summary": "Smashing Magazine guide on designing AI recommendation features so users keep a sense of ownership over the result.",
+      "whyItMatters": "Practical patterns for recommendation UIs you may be designing now.",
+      "featuredSlot": "top",
+      "previouslyFeatured": false
+    },
+    {
+      "id": "f4f8f83612b2f1adceb58703e370537f63fd2ba6",
+      "url": "https://www.designsystemscollective.com/when-ai-writes-and-reviews-mobile-ui-who-enforces-the-design-system-6801eef6b513?source=rss----dbd299f90c1d---4",
+      "canonicalUrl": "https://designsystemscollective.com/when-ai-writes-and-reviews-mobile-ui-who-enforces-the-design-system-6801eef6b513?source=rss----dbd299f90c1d---4",
+      "title": "When AI Writes and Reviews Mobile UI, Who Enforces the Design System?",
+      "source": "Design Systems Collective",
+      "sourceTier": 2,
+      "categoryHint": "Opinion",
+      "author": "Abi Farhan",
+      "publishedAt": "2026-12-22T11:57:04Z",
+      "fetchedAt": "2026-12-28T11:09:02Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "total": 3.5,
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "ui-generation"
+      ],
+      "summary": "Essay asking who enforces design-system rules when AI both writes and reviews mobile UI code.",
+      "whyItMatters": "Raises the governance gap for teams letting AI touch production components.",
+      "featuredSlot": "top",
+      "previouslyFeatured": false
+    },
+    {
+      "id": "e809e0ff5f6d3e6f147ac77f86526aaeca6e8c78",
+      "url": "https://sidebar.io/out/50279?ref=rss",
+      "canonicalUrl": "https://sidebar.io/out/50279",
+      "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+      "source": "Sidebar",
+      "sourceTier": 3,
+      "categoryHint": "News",
+      "author": null,
+      "publishedAt": "2026-12-24T05:01:00Z",
+      "fetchedAt": "2026-12-28T11:09:02Z",
+      "signals": {
+        "hnPoints": null,
+        "hnComments": null,
+        "redditScore": null,
+        "githubStars": null,
+        "githubStarsDelta": null,
+        "crossSourceCount": 1
+      },
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 5,
+        "credibility": 4
+      },
+      "total": 3.5,
+      "category": "News",
+      "tags": [
+        "hardware",
+        "visual-design"
+      ],
+      "summary": "Sidebar highlights how brutalism and the Walkman shaped the design of Nothing's first AI product.",
+      "whyItMatters": "A design-led look at an AI device's visual language.",
+      "featuredSlot": "top",
+      "previouslyFeatured": false
+    }
+  ],
+  "innovations": [],
+  "trending": [],
+  "byCategory": {
+    "News": [
+      {
+        "id": "fa6de52358d4bfd4c00cbcf8afbf216593fcd70e",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "canonicalUrl": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+        "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+        "source": "WIRED: AI",
+        "sourceTier": 2,
+        "categoryHint": "News",
+        "author": "David Nield",
+        "publishedAt": "2026-12-26T10:30:00Z",
+        "fetchedAt": "2026-12-28T11:09:01Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 3,
+          "novelty": 5,
+          "credibility": 6
+        },
+        "total": 4.3,
+        "category": "News",
+        "tags": [
+          "agent-skills",
+          "gemini"
+        ],
+        "summary": "WIRED reports that Google Gemini Gems are being turned into skills, available free to all users.",
+        "whyItMatters": "Skills are spreading across assistants, so portable design instructions matter more.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "e809e0ff5f6d3e6f147ac77f86526aaeca6e8c78",
+        "url": "https://sidebar.io/out/50279?ref=rss",
+        "canonicalUrl": "https://sidebar.io/out/50279",
+        "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+        "source": "Sidebar",
+        "sourceTier": 3,
+        "categoryHint": "News",
+        "author": null,
+        "publishedAt": "2026-12-24T05:01:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 1,
+          "novelty": 5,
+          "credibility": 4
+        },
+        "total": 3.5,
+        "category": "News",
+        "tags": [
+          "hardware",
+          "visual-design"
+        ],
+        "summary": "Sidebar highlights how brutalism and the Walkman shaped the design of Nothing's first AI product.",
+        "whyItMatters": "A design-led look at an AI device's visual language.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "df8142ad26b95139430d1c7fe10bf9499bbc3eee",
+        "url": "https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung",
+        "canonicalUrl": "https://creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung",
+        "title": "The worst AI slop of 2026, from Colgate to Samsung",
+        "source": "Creative Bloq",
+        "sourceTier": 2,
+        "categoryHint": "News",
+        "author": "Joe Foley",
+        "publishedAt": "2026-12-24T14:00:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 1,
+          "novelty": 2,
+          "credibility": 5
+        },
+        "total": 2.6,
+        "category": "News",
+        "tags": [
+          "ai-quality",
+          "brand"
+        ],
+        "summary": "Roundup of weak AI-generated ads and campaigns from 2026, including big-brand examples.",
+        "whyItMatters": "Useful as a checklist of what to avoid in AI-assisted visuals.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "20a96c14b000fb1dd69278d53127a49fdd24eac7",
+        "url": "https://sidebar.io/out/50267?ref=rss",
+        "canonicalUrl": "https://sidebar.io/out/50267",
+        "title": "AI can’t see (yet)",
+        "source": "Sidebar",
+        "sourceTier": 3,
+        "categoryHint": "News",
+        "author": null,
+        "publishedAt": "2026-12-22T05:01:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 4
+        },
+        "total": 2.4,
+        "category": "News",
+        "tags": [
+          "ai-vision"
+        ],
+        "summary": "Sidebar link on AI's limits in seeing; the title gives few details.",
+        "whyItMatters": "May bear on visual-understanding limits in design tools.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "005dd6ae7aabf847c9054eff32a7387e3e3f767c",
+        "url": "https://sidebar.io/out/50272?ref=rss",
+        "canonicalUrl": "https://sidebar.io/out/50272",
+        "title": "A universe for agents",
+        "source": "Sidebar",
+        "sourceTier": 3,
+        "categoryHint": "News",
+        "author": null,
+        "publishedAt": "2026-12-23T05:01:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 4
+        },
+        "total": 2.4,
+        "category": "News",
+        "tags": [
+          "agent-ux"
+        ],
+        "summary": "Sidebar link to a piece on a universe for agents; the title says little about specifics.",
+        "whyItMatters": "Possibly relevant to agent-facing interfaces.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "b27d2c3beeff9904fab3cb048e5763bf48d3fd72",
+        "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
+        "canonicalUrl": "https://creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
+        "title": "2026 was the year AI finally became a PR disaster for brands",
+        "source": "Creative Bloq",
+        "sourceTier": 2,
+        "categoryHint": "News",
+        "author": "Daniel John",
+        "publishedAt": "2026-12-27T13:47:11Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 2,
+          "credibility": 5
+        },
+        "total": 2.3,
+        "category": "News",
+        "tags": [
+          "brand",
+          "ai-quality"
+        ],
+        "summary": "Year-end look at AI-made work that backfired on brands in 2026.",
+        "whyItMatters": "A reminder of how audiences react to AI-generated brand visuals.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      }
+    ],
+    "Research": [
+      {
+        "id": "4a08490851f6799a43fc76ed287faefd5e58c253",
+        "url": "https://tldr.takara.ai/p/2612.38115",
+        "canonicalUrl": "https://tldr.takara.ai/p/2612.38115",
+        "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+        "source": "Hugging Face Daily Papers",
+        "sourceTier": 1,
+        "categoryHint": "Research",
+        "author": null,
+        "publishedAt": "2026-12-23T01:04:20Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 0,
+          "novelty": 6,
+          "credibility": 7
+        },
+        "total": 4.3,
+        "category": "Research",
+        "tags": [
+          "agent-skills",
+          "security"
+        ],
+        "summary": "Paper describing a security check that runs on agent skills before they are published, aimed at catching unsafe packaged instructions.",
+        "whyItMatters": "If you share or install skills, expect vetting steps like this to become normal.",
+        "featuredSlot": "lead",
+        "previouslyFeatured": false
+      }
+    ],
+    "Tutorials": [
+      {
+        "id": "5c6eb5b979356888fb867b9f4b0cbe0c87011dd8",
+        "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+        "canonicalUrl": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+        "title": "Designing AI Recommendations Users Can Own",
+        "source": "Smashing Magazine",
+        "sourceTier": 2,
+        "categoryHint": "Tutorials",
+        "author": "Victor Yocco",
+        "publishedAt": "2026-12-22T13:00:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 1,
+          "novelty": 4,
+          "credibility": 6
+        },
+        "total": 3.9,
+        "category": "Tutorials",
+        "tags": [
+          "ux-patterns",
+          "ai-products"
+        ],
+        "summary": "Smashing Magazine guide on designing AI recommendation features so users keep a sense of ownership over the result.",
+        "whyItMatters": "Practical patterns for recommendation UIs you may be designing now.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "94bfb201fd59095f0bc38e6e9220d2d96fa08863",
+        "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+        "canonicalUrl": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill",
+        "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
+        "source": "Towards Data Science",
+        "sourceTier": 2,
+        "categoryHint": "Tutorials",
+        "author": "Robin von Malottki",
+        "publishedAt": "2026-12-26T11:09:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 1,
+          "novelty": 4,
+          "credibility": 5
+        },
+        "total": 3.4,
+        "category": "Tutorials",
+        "tags": [
+          "agent-skills",
+          "data-visualization"
+        ],
+        "summary": "Walkthrough of packaging a personal dashboard style into one reusable Claude skill so output follows the same look each time.",
+        "whyItMatters": "A concrete pattern for encoding visual style rules into a skill.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "64270827c7c4d449243251aec0d03ea4dd46562a",
+        "url": "https://medium.com/@dearpermatasari18/dari-brd-ke-figma-dalam-hitungan-menit-cara-saya-memanfaatkan-ai-figma-connector-untuk-810fb7f683ba?source=rss------ai_design-5",
+        "canonicalUrl": "https://medium.com/@dearpermatasari18/dari-brd-ke-figma-dalam-hitungan-menit-cara-saya-memanfaatkan-ai-figma-connector-untuk-810fb7f683ba?source=rss------ai_design-5",
+        "title": "Dari BRD ke Figma dalam Hitungan Menit: Cara Saya Memanfaatkan AI & Figma Connector untuk…",
+        "source": "Medium: ai-design tag",
+        "sourceTier": 3,
+        "categoryHint": "Opinion",
+        "author": "DearRegita",
+        "publishedAt": "2026-12-22T08:01:27Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 0,
+          "novelty": 4,
+          "credibility": 4
+        },
+        "total": 3,
+        "category": "Tutorials",
+        "tags": [
+          "figma",
+          "designer-workflow"
+        ],
+        "summary": "Indonesian-language walkthrough of going from a business requirements document to Figma using AI and the Figma connector.",
+        "whyItMatters": "Shows an AI-to-Figma workflow in practice.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "cf7b5c2aca3ebfca173b7bb587a4b764663d920f",
+        "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+        "canonicalUrl": "https://lovable.dev/blog/pottery-studio-booking-system",
+        "title": "How I built my pottery studio's booking system and website with Lovable",
+        "source": "Lovable Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": "Olivia Grace",
+        "publishedAt": "2026-12-22T08:00:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 6
+        },
+        "total": 2.7,
+        "category": "Tutorials",
+        "tags": [
+          "ui-generation",
+          "lovable",
+          "designer-workflow"
+        ],
+        "summary": "A studio owner describes building a booking system and website with Lovable, a case study from the vendor blog.",
+        "whyItMatters": "A look at what non-designers now ship with prompt-driven site builders.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "9904d6c9a003bfd0146ad5eaffd4886f6439f5cd",
+        "url": "https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4",
+        "canonicalUrl": "https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4",
+        "title": "Stop Using Claude Like It’s 2026",
+        "source": "UX Planet",
+        "sourceTier": 3,
+        "categoryHint": "Tutorials",
+        "author": "Nick Babich",
+        "publishedAt": "2026-12-27T17:02:52Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 2,
+          "credibility": 4
+        },
+        "total": 2.2,
+        "category": "Tutorials",
+        "tags": [
+          "designer-workflow",
+          "claude"
+        ],
+        "summary": "Tips article on getting more out of Claude for design work.",
+        "whyItMatters": "May offer a few prompting habits worth trying.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      }
+    ],
+    "Tools & Releases": [
+      {
+        "id": "fe7c082293dfbaaabc00c69bfaa05c86772923b1",
+        "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+        "canonicalUrl": "https://lovable.dev/blog/every-preview-runs-on-oj",
+        "title": "Every Lovable preview now runs on OJ",
+        "source": "Lovable Blog",
+        "sourceTier": 1,
+        "categoryHint": "Tools & Releases",
+        "author": "Raphael Amorim",
+        "publishedAt": "2026-12-22T12:00:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 0,
+          "novelty": 5,
+          "credibility": 8
+        },
+        "total": 4.2,
+        "category": "Tools & Releases",
+        "tags": [
+          "ui-generation",
+          "lovable"
+        ],
+        "summary": "Lovable says its generated app previews now run on a new runtime called OJ. The post comes from the company itself and covers how previews are served.",
+        "whyItMatters": "Previews are where you judge generated UI, so changes here affect how you review it.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      }
+    ],
+    "Policy & Safety": [],
+    "Business": [],
+    "Opinion": [
+      {
+        "id": "f4f8f83612b2f1adceb58703e370537f63fd2ba6",
+        "url": "https://www.designsystemscollective.com/when-ai-writes-and-reviews-mobile-ui-who-enforces-the-design-system-6801eef6b513?source=rss----dbd299f90c1d---4",
+        "canonicalUrl": "https://designsystemscollective.com/when-ai-writes-and-reviews-mobile-ui-who-enforces-the-design-system-6801eef6b513?source=rss----dbd299f90c1d---4",
+        "title": "When AI Writes and Reviews Mobile UI, Who Enforces the Design System?",
+        "source": "Design Systems Collective",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Abi Farhan",
+        "publishedAt": "2026-12-22T11:57:04Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 5,
+          "trend": 0,
+          "novelty": 4,
+          "credibility": 5
+        },
+        "total": 3.5,
+        "category": "Opinion",
+        "tags": [
+          "design-systems",
+          "ui-generation"
+        ],
+        "summary": "Essay asking who enforces design-system rules when AI both writes and reviews mobile UI code.",
+        "whyItMatters": "Raises the governance gap for teams letting AI touch production components.",
+        "featuredSlot": "top",
+        "previouslyFeatured": false
+      },
+      {
+        "id": "ad907f3dc0d01ddb9205eea41e593312327eac5a",
+        "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+        "canonicalUrl": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+        "title": "The danger of delegating UX research synthesis to AI",
+        "source": "UX Collective",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Minh N. Ly",
+        "publishedAt": "2026-12-27T14:03:39Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 5
+        },
+        "total": 2.9,
+        "category": "Opinion",
+        "tags": [
+          "ux-research",
+          "designer-workflow"
+        ],
+        "summary": "Essay arguing that handing UX research synthesis to AI carries risks for the quality of findings.",
+        "whyItMatters": "Worth reading before you let a tool summarize your interview notes.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "971babf46b49f29c20caf1420cdc394cf06dbeb3",
+        "url": "https://medium.com/illumination/how-openais-operator-asks-before-it-acts-designing-stop-signs-for-ai-agents-6836d6deaff4?source=rss------ai_design-5",
+        "canonicalUrl": "https://medium.com/illumination/how-openais-operator-asks-before-it-acts-designing-stop-signs-for-ai-agents-6836d6deaff4?source=rss------ai_design-5",
+        "title": "How OpenAI’s Operator Asks Before It Acts: Designing Stop Signs for AI Agents",
+        "source": "Medium: ai-design tag",
+        "sourceTier": 3,
+        "categoryHint": "Opinion",
+        "author": "Nishkarsh Gupta",
+        "publishedAt": "2026-12-24T23:17:38Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 4
+        },
+        "total": 2.8,
+        "category": "Opinion",
+        "tags": [
+          "agent-ux",
+          "ux-patterns"
+        ],
+        "summary": "Looks at how OpenAI's Operator pauses to ask permission, as a model for confirmation steps in agent interfaces.",
+        "whyItMatters": "Concrete reference for designing stop points in agent flows.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "e303887ad48ab88e07301db02ad5ad3a93bdd1a5",
+        "url": "https://medium.com/@kushagraswami/figma-to-code-is-a-communication-problem-19df3d39d4ea?source=rss------ai_design-5",
+        "canonicalUrl": "https://medium.com/@kushagraswami/figma-to-code-is-a-communication-problem-19df3d39d4ea?source=rss------ai_design-5",
+        "title": "Figma to Code Is a Communication Problem",
+        "source": "Medium: ai-design tag",
+        "sourceTier": 3,
+        "categoryHint": "Opinion",
+        "author": "Kushagra Swami",
+        "publishedAt": "2026-12-25T21:51:00Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 4
+        },
+        "total": 2.8,
+        "category": "Opinion",
+        "tags": [
+          "design-to-code",
+          "designer-workflow"
+        ],
+        "summary": "Essay framing the Figma-to-code handoff as a communication problem rather than a tooling one.",
+        "whyItMatters": "Shifts focus from converters to shared specs between design and engineering.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "ee489d6bbad096b107054205cdecef498e29307d",
+        "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+        "canonicalUrl": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+        "title": "The year AI made us rethink what designers actually do",
+        "source": "UX Collective",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Tejj",
+        "publishedAt": "2026-12-23T21:29:15Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 4,
+          "trend": 0,
+          "novelty": 2,
+          "credibility": 5
+        },
+        "total": 2.7,
+        "category": "Opinion",
+        "tags": [
+          "designer-workflow",
+          "role-of-design"
+        ],
+        "summary": "Year-in-review essay on how AI changed what designers are expected to do.",
+        "whyItMatters": "Good prompt to reassess your own role and skills going into the new year.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "8916274419a4e9507e540c0d60291d9805365809",
+        "url": "https://dribbble.com/stories/2026/12/24/how-to-design-for-ai-agent-interactions-in-healthtech",
+        "canonicalUrl": "https://dribbble.com/stories/2026/12/24/how-to-design-for-ai-agent-interactions-in-healthtech",
+        "title": "How To Design for AI Agent Interactions in HealthTech",
+        "source": "Dribbble Stories",
+        "sourceTier": 3,
+        "categoryHint": "Opinion",
+        "author": null,
+        "publishedAt": "2026-12-24T06:18:46Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 4
+        },
+        "total": 2.4,
+        "category": "Opinion",
+        "tags": [
+          "agent-ux",
+          "healthtech"
+        ],
+        "summary": "Guide to designing AI agent interactions in health technology products.",
+        "whyItMatters": "Domain-specific pointers for high-stakes agent UI.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "d87a0105f47aa7a60f976825a0563a28fbdb39e0",
+        "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261221",
+        "canonicalUrl": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261221",
+        "title": "UX Roundup: Merry Christmas! | UX Christmas Song | Paid Consumer AI | 3 UXR Methods Dominate Job Ads | Bigger AI Is Better AI | Model Release Anxiety | Moving Past UI Monoculture | Usage Meter Worries",
+        "source": "Jakob Nielsen on UX",
+        "sourceTier": 2,
+        "categoryHint": "Opinion",
+        "author": "Jakob Nielsen",
+        "publishedAt": "2026-12-21T12:21:31Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 2,
+          "credibility": 5
+        },
+        "total": 2.3,
+        "category": "Opinion",
+        "tags": [
+          "ux-research",
+          "roundup"
+        ],
+        "summary": "Jakob Nielsen's end-of-year UX roundup, covering research job ads, AI model releases and interface trends.",
+        "whyItMatters": "Skim for the year-end state of UX practice.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "8e58310313b1e2f6e7d55f04f0b09ba28480427e",
+        "url": "https://medium.com/@johnsonzagazor06/can-ai-generate-good-designs-from-raw-user-data-a-frontend-developers-take-ff480c2a96a5?source=rss------ai_design-5",
+        "canonicalUrl": "https://medium.com/@johnsonzagazor06/can-ai-generate-good-designs-from-raw-user-data-a-frontend-developers-take-ff480c2a96a5?source=rss------ai_design-5",
+        "title": "Can AI Generate Good Designs from Raw User Data? A Frontend Developer’s Take",
+        "source": "Medium: ai-design tag",
+        "sourceTier": 3,
+        "categoryHint": "Opinion",
+        "author": "Johnson Okafor",
+        "publishedAt": "2026-12-22T07:11:19Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 3
+        },
+        "total": 2.3,
+        "category": "Opinion",
+        "tags": [
+          "ui-generation",
+          "user-research"
+        ],
+        "summary": "A front-end developer's view on whether AI can generate good designs from raw user data.",
+        "whyItMatters": "Developer perspective on the same question as a similar post this week.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "10ccd65223da88b6054893a87fb87f91441d754c",
+        "url": "https://blog.stackademic.com/can-ai-make-good-designs-from-raw-user-data-017f0ee8eaed?source=rss------ai_design-5",
+        "canonicalUrl": "https://blog.stackademic.com/can-ai-make-good-designs-from-raw-user-data-017f0ee8eaed?source=rss------ai_design-5",
+        "title": "Can AI Make Good Designs from Raw User Data?",
+        "source": "Medium: ai-design tag",
+        "sourceTier": 3,
+        "categoryHint": "Opinion",
+        "author": "Nishkarsh Gupta",
+        "publishedAt": "2026-12-24T02:26:08Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 3,
+          "credibility": 3
+        },
+        "total": 2.3,
+        "category": "Opinion",
+        "tags": [
+          "ui-generation",
+          "user-research"
+        ],
+        "summary": "Explores whether AI can produce good designs straight from raw user data.",
+        "whyItMatters": "Tests a claim many tool vendors are making.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      },
+      {
+        "id": "dd9d2c4ab95c469b30bfb917e51b63d430d8e4a2",
+        "url": "https://medium.com/design-bootcamp/im-betting-on-5-ai-trends-for-2027-the-first-is-my-agent-learning-to-shut-up-1006358242cf?source=rss----48e972f5c24e---4",
+        "canonicalUrl": "https://medium.com/design-bootcamp/im-betting-on-5-ai-trends-for-2027-the-first-is-my-agent-learning-to-shut-up-1006358242cf?source=rss----48e972f5c24e---4",
+        "title": "I’m betting on 5 AI trends for 2027: The first is my agent learning to shut up",
+        "source": "Bootcamp (UX publication)",
+        "sourceTier": 3,
+        "categoryHint": "Opinion",
+        "author": "Abhirupa Mitra",
+        "publishedAt": "2026-12-28T10:16:41Z",
+        "fetchedAt": "2026-12-28T11:09:02Z",
+        "signals": {
+          "hnPoints": null,
+          "hnComments": null,
+          "redditScore": null,
+          "githubStars": null,
+          "githubStarsDelta": null,
+          "crossSourceCount": 1
+        },
+        "scores": {
+          "importance": 3,
+          "trend": 0,
+          "novelty": 2,
+          "credibility": 3
+        },
+        "total": 2,
+        "category": "Opinion",
+        "tags": [
+          "ai-products",
+          "predictions"
+        ],
+        "summary": "Personal predictions for AI in 2027, with an emphasis on agents that interrupt less.",
+        "whyItMatters": "Speculation, but it flags agent restraint as a design problem.",
+        "featuredSlot": null,
+        "previouslyFeatured": false
+      }
+    ]
+  },
+  "stats": {
+    "collected": 38,
+    "afterDedupe": 38,
+    "ranked": 27
+  }
+}

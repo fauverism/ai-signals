@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-28",
+  "batch": 1,
+  "items": [
+    {
+      "id": "4a08490851f6799a43fc76ed287faefd5e58c253",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 6,
+        "credibility": 7
+      },
+      "category": "Research",
+      "tags": [
+        "agent-skills",
+        "security"
+      ],
+      "summary": "Paper describing a security check that runs on agent skills before they are published, aimed at catching unsafe packaged instructions.",
+      "whyItMatters": "If you share or install skills, expect vetting steps like this to become normal.",
+      "organization": "skillspector"
+    },
+    {
+      "id": "fe7c082293dfbaaabc00c69bfaa05c86772923b1",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 5,
+        "credibility": 8
+      },
+      "category": "Tools & Releases",
+      "tags": [
+        "ui-generation",
+        "lovable"
+      ],
+      "summary": "Lovable says its generated app previews now run on a new runtime called OJ. The post comes from the company itself and covers how previews are served.",
+      "whyItMatters": "Previews are where you judge generated UI, so changes here affect how you review it.",
+      "organization": "lovable"
+    },
+    {
+      "id": "cf7b5c2aca3ebfca173b7bb587a4b764663d920f",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 6
+      },
+      "category": "Tutorials",
+      "tags": [
+        "ui-generation",
+        "lovable",
+        "designer-workflow"
+      ],
+      "summary": "A studio owner describes building a booking system and website with Lovable, a case study from the vendor blog.",
+      "whyItMatters": "A look at what non-designers now ship with prompt-driven site builders.",
+      "organization": "lovable"
+    },
+    {
+      "id": "ad907f3dc0d01ddb9205eea41e593312327eac5a",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-research",
+        "designer-workflow"
+      ],
+      "summary": "Essay arguing that handing UX research synthesis to AI carries risks for the quality of findings.",
+      "whyItMatters": "Worth reading before you let a tool summarize your interview notes.",
+      "organization": "ux-collective"
+    },
+    {
+      "id": "b27d2c3beeff9904fab3cb048e5763bf48d3fd72",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "News",
+      "tags": [
+        "brand",
+        "ai-quality"
+      ],
+      "summary": "Year-end look at AI-made work that backfired on brands in 2026.",
+      "whyItMatters": "A reminder of how audiences react to AI-generated brand visuals.",
+      "organization": "creative-bloq"
+    },
+    {
+      "id": "94bfb201fd59095f0bc38e6e9220d2d96fa08863",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Tutorials",
+      "tags": [
+        "agent-skills",
+        "data-visualization"
+      ],
+      "summary": "Walkthrough of packaging a personal dashboard style into one reusable Claude skill so output follows the same look each time.",
+      "whyItMatters": "A concrete pattern for encoding visual style rules into a skill.",
+      "organization": "towards-data-science",
+      "trendReason": "Skills are a live theme this week across several stories."
+    },
+    {
+      "id": "fa6de52358d4bfd4c00cbcf8afbf216593fcd70e",
+      "scores": {
+        "importance": 4,
+        "trend": 3,
+        "novelty": 5,
+        "credibility": 6
+      },
+      "category": "News",
+      "tags": [
+        "agent-skills",
+        "gemini"
+      ],
+      "summary": "WIRED reports that Google Gemini Gems are being turned into skills, available free to all users.",
+      "whyItMatters": "Skills are spreading across assistants, so portable design instructions matter more.",
+      "organization": "google",
+      "trendReason": "Skills coverage from several outlets this week."
+    },
+    {
+      "id": "df8142ad26b95139430d1c7fe10bf9499bbc3eee",
+      "scores": {
+        "importance": 3,
+        "trend": 1,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "News",
+      "tags": [
+        "ai-quality",
+        "brand"
+      ],
+      "summary": "Roundup of weak AI-generated ads and campaigns from 2026, including big-brand examples.",
+      "whyItMatters": "Useful as a checklist of what to avoid in AI-assisted visuals.",
+      "organization": "creative-bloq"
+    },
+    {
+      "id": "ee489d6bbad096b107054205cdecef498e29307d",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow",
+        "role-of-design"
+      ],
+      "summary": "Year-in-review essay on how AI changed what designers are expected to do.",
+      "whyItMatters": "Good prompt to reassess your own role and skills going into the new year.",
+      "organization": "ux-collective"
+    },
+    {
+      "id": "5c6eb5b979356888fb867b9f4b0cbe0c87011dd8",
+      "scores": {
+        "importance": 5,
+        "trend": 1,
+        "novelty": 4,
+        "credibility": 6
+      },
+      "category": "Tutorials",
+      "tags": [
+        "ux-patterns",
+        "ai-products"
+      ],
+      "summary": "Smashing Magazine guide on designing AI recommendation features so users keep a sense of ownership over the result.",
+      "whyItMatters": "Practical patterns for recommendation UIs you may be designing now.",
+      "organization": "smashing-magazine"
+    },
+    {
+      "id": "f4f8f83612b2f1adceb58703e370537f63fd2ba6",
+      "scores": {
+        "importance": 5,
+        "trend": 0,
+        "novelty": 4,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-systems",
+        "ui-generation"
+      ],
+      "summary": "Essay asking who enforces design-system rules when AI both writes and reviews mobile UI code.",
+      "whyItMatters": "Raises the governance gap for teams letting AI touch production components.",
+      "organization": "design-systems-collective"
+    },
+    {
+      "id": "d87a0105f47aa7a60f976825a0563a28fbdb39e0",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 5
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-research",
+        "roundup"
+      ],
+      "summary": "Jakob Nielsen's end-of-year UX roundup, covering research job ads, AI model releases and interface trends.",
+      "whyItMatters": "Skim for the year-end state of UX practice.",
+      "organization": "nielsen-norman"
+    },
+    {
+      "id": "dd9d2c4ab95c469b30bfb917e51b63d430d8e4a2",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-products",
+        "predictions"
+      ],
+      "summary": "Personal predictions for AI in 2027, with an emphasis on agents that interrupt less.",
+      "whyItMatters": "Speculation, but it flags agent restraint as a design problem.",
+      "organization": "independent"
+    },
+    {
+      "id": "07e0ff705469a45cfa327a960a744d5ed0a592fa",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "ux-patterns",
+        "healthtech"
+      ],
+      "summary": "Commentary on patient reaction to AI chatbot answers in a medical setting.",
+      "whyItMatters": "Context for trust questions in health-related AI interfaces.",
+      "organization": "independent"
+    },
+    {
+      "id": "9904d6c9a003bfd0146ad5eaffd4886f6439f5cd",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 4
+      },
+      "category": "Tutorials",
+      "tags": [
+        "designer-workflow",
+        "claude"
+      ],
+      "summary": "Tips article on getting more out of Claude for design work.",
+      "whyItMatters": "May offer a few prompting habits worth trying.",
+      "organization": "independent"
+    },
+    {
+      "id": "e303887ad48ab88e07301db02ad5ad3a93bdd1a5",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "design-to-code",
+        "designer-workflow"
+      ],
+      "summary": "Essay framing the Figma-to-code handoff as a communication problem rather than a tooling one.",
+      "whyItMatters": "Shifts focus from converters to shared specs between design and engineering.",
+      "organization": "independent"
+    },
+    {
+      "id": "971e6219644797b0b317c28cb7776bfbc09e3ec1",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "motion-design"
+      ],
+      "summary": "Opinion piece on why motion work gets dropped from product backlogs.",
+      "whyItMatters": "Relevant if you push for motion in AI-accelerated delivery.",
+      "organization": "independent"
+    },
+    {
+      "id": "f89ff29227dcfa3ebe8cb109a18a3cee9b35c3d6",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "designer-workflow"
+      ],
+      "summary": "Bilingual essay questioning whether AI makes everyone a skilled professional.",
+      "whyItMatters": "A skeptical take on skill claims in the AI era.",
+      "organization": "independent"
+    },
+    {
+      "id": "971babf46b49f29c20caf1420cdc394cf06dbeb3",
+      "scores": {
+        "importance": 4,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "agent-ux",
+        "ux-patterns"
+      ],
+      "summary": "Looks at how OpenAI's Operator pauses to ask permission, as a model for confirmation steps in agent interfaces.",
+      "whyItMatters": "Concrete reference for designing stop points in agent flows.",
+      "organization": "openai"
+    },
+    {
+      "id": "d1f071a8d2b64d2141aecd4d857bc051e4e9502c",
+      "scores": {
+        "importance": 2,
+        "trend": 0,
+        "novelty": 2,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "ai-products"
+      ],
+      "summary": "Short piece on an AI concept called Prairie Dog AI; the title gives little detail.",
+      "whyItMatters": "Low-signal item; check before relying on it.",
+      "organization": "independent"
+    },
+    {
+      "id": "8916274419a4e9507e540c0d60291d9805365809",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 4
+      },
+      "category": "Opinion",
+      "tags": [
+        "agent-ux",
+        "healthtech"
+      ],
+      "summary": "Guide to designing AI agent interactions in health technology products.",
+      "whyItMatters": "Domain-specific pointers for high-stakes agent UI.",
+      "organization": "dribbble"
+    },
+    {
+      "id": "e809e0ff5f6d3e6f147ac77f86526aaeca6e8c78",
+      "scores": {
+        "importance": 4,
+        "trend": 1,
+        "novelty": 5,
+        "credibility": 4
+      },
+      "category": "News",
+      "tags": [
+        "hardware",
+        "visual-design"
+      ],
+      "summary": "Sidebar highlights how brutalism and the Walkman shaped the design of Nothing's first AI product.",
+      "whyItMatters": "A design-led look at an AI device's visual language.",
+      "organization": "nothing"
+    },
+    {
+      "id": "10ccd65223da88b6054893a87fb87f91441d754c",
+      "scores": {
+        "importance": 3,
+        "trend": 0,
+        "novelty": 3,
+        "credibility": 3
+      },
+      "category": "Opinion",
+      "tags": [
+        "ui-generation",
+        "user-research"
+      ],
+      "summary": "Explores whether AI can produce good designs straight from raw user data.",
+      "whyItMatters": "Tests a claim many tool vendors are making.",
+      "organization": "independent"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "0f237da983e3dd27fe7f07767c949a2cb368fe51",
+      "reason": "off-beat"
+    },
+    {
+      "id": "ef7d4dbb02720c08c097dc67885ac7812bba0906",
+      "reason": "off-beat"
+    },
+    {
+      "id": "84cce3d6973d7d40169d59a26984544c385b21d1",
+      "reason": "off-beat"
+    },
+    {
+      "id": "ae550d622119dcc55e4d1a44398028b0a314583e",
+      "reason": "listicle"
+    },
+    {
+      "id": "92da2d76db3fd8c89cd39c6f6d3a092d52342a9e",
+      "reason": "off-beat"
+    },
+    {
+      "id": "bb3aef88502990506ecbf784a922bb5a5ba1aa93",
+      "reason": "listicle"
+    },
+    {
+      "id": "8950119f4170d79e52f185b446669829cb06043d",
+      "reason": "off-beat"
+    }
+  ],
+  "clusterLabels": [],
+  "fetches": []
+}
